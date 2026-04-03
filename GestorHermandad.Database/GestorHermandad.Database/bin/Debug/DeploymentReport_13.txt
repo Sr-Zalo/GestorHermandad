@@ -1,0 +1,26 @@
+﻿** Aspectos destacados
+     Tablas que se volverán a crear con los datos migrados
+       [dbo].[Event]
+     Índices clúster que se van a quitar
+       Ninguno
+     Índices clúster que se van a crear
+       Ninguno
+     Posibles incidencias de datos
+       Debe agregarse la columna [dbo].[Event].[LocationId] de la tabla [dbo].[Event], pero esta columna no tiene un valor
+         predeterminado y no admite valores NULL. Si la tabla contiene datos, el script ALTER no funcionará. Para evitar esta
+         incidencia, agregue un valor predeterminado a la columna, márquela de modo que permita valores NULL o habilite la
+         generación de valores predeterminados inteligentes como opción de implementación.
+
+** Acciones del usuario
+     Quitar
+       restricción sin nombre en [dbo].[Event] (Restricción DEFAULT)
+     Volver a crear la tabla
+       [dbo].[Event] (Tabla)
+     Crear
+       [dbo].[FK_Event_Location] (Clave externa)
+
+** Acciones de compatibilidad
+
+El nivel de compatibilidad del esquema de destino 170 no se admite, lo cual puede comportar un comportamiento indefinido. Actualice a una versión posterior que admita este nivel de compatibilidad. 
+Debe agregarse la columna [dbo].[Event].[LocationId] de la tabla [dbo].[Event], pero esta columna no tiene un valor predeterminado y no admite valores NULL. Si la tabla contiene datos, el script ALTER no funcionará. Para evitar esta incidencia, agregue un valor predeterminado a la columna, márquela de modo que permita valores NULL o habilite la generación de valores predeterminados inteligentes como opción de implementación.
+

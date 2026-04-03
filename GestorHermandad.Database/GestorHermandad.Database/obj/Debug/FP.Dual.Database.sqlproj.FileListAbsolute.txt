@@ -1,0 +1,16 @@
+C:\Users\GonzaloLópezLuqueOGA\source\repos\FP.Dual.Database\FP.Dual.Database\bin\Debug\FP.Dual.Database.dacpac
+C:\Users\GonzaloLópezLuqueOGA\source\repos\FP.Dual.Database\FP.Dual.Database\bin\Debug\FP.Dual.Database.dll
+C:\Users\GonzaloLópezLuqueOGA\source\repos\FP.Dual.Database\FP.Dual.Database\bin\Debug\FP.Dual.Database.pdb
+C:\Users\GonzaloLópezLuqueOGA\source\repos\FP.Dual.Database\FP.Dual.Database\obj\Debug\FP.Dual.Database.sqlproj.AssemblyReference.cache
+C:\Users\GonzaloLópezLuqueOGA\source\repos\FP.Dual.Database\FP.Dual.Database\obj\Debug\FP.Dual.Database.dll
+C:\Users\GonzaloLópezLuqueOGA\source\repos\FP.Dual.Database\FP.Dual.Database\obj\Debug\FP.Dual.Database.pdb
+C:\Users\GonzaloLópezLuqueOGA\source\repos\FP.Dual\FP.Dual.Database\FP.Dual.Database\bin\Debug\FP.Dual.Database.dacpac
+C:\Users\GonzaloLópezLuqueOGA\source\repos\FP.Dual\FP.Dual.Database\FP.Dual.Database\obj\Debug\FP.Dual.Database.sqlproj.AssemblyReference.cache
+C:\Users\GonzaloLópezLuqueOGA\source\repos\FP.Dual\FP.Dual.Database\FP.Dual.Database\obj\Debug\FP.Dual.Database.dll
+C:\Users\GonzaloLópezLuqueOGA\source\repos\FP.Dual\FP.Dual.Database\FP.Dual.Database\obj\Debug\FP.Dual.Database.pdb
+C:\Users\GonzaloLópezLuqueOGA\source\repos\FP.Dual\FP.Dual.Database\FP.Dual.Database\bin\Debug\FP.Dual.Database.dll
+C:\Users\GonzaloLópezLuqueOGA\source\repos\FP.Dual\FP.Dual.Database\FP.Dual.Database\bin\Debug\FP.Dual.Database.pdb
+C:\Users\GonzaloLópezLuqueOGA\source\repos\FP.Dual\FP.Dual.Database\FP.Dual.Database\obj\Debug\Model.xml
+C:\Users\GonzaloLópezLuqueOGA\source\repos\FP.Dual\FP.Dual.Database\FP.Dual.Database\obj\Debug\refactor.xml
+C:\Users\GonzaloLópezLuqueOGA\source\repos\FP.Dual\FP.Dual.Database\FP.Dual.Database\obj\Debug\postdeploy.sql
+C:\Users\GonzaloLópezLuqueOGA\source\repos\FP.Dual\FP.Dual.Database\FP.Dual.Database\obj\Debug\predeploy.sql

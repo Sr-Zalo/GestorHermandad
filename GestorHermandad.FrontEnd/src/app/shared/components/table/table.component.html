@@ -1,0 +1,39 @@
+<table>
+    <thead>
+        <tr>
+            <th *ngFor="let col of columns" (click)="onSort(col.field, col.sortable)"
+                [style.cursor]="col.sortable ? 'pointer' : 'default'">
+                {{ col.header }}
+                <span *ngIf="col.sortable && sortField === col.field">
+                    {{ sortDirection === 'asc' ? '⬆' : '⬇' }}
+                </span>
+            </th>
+            <th *ngIf="showActions">Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody *ngIf="data.length > 0">
+        <tr *ngFor="let item of data">
+            <td *ngFor="let col of columns">
+                <span *ngIf="col.field === 'estado'">
+                    {{ getEstadoLabel(item[col.field]) }}
+                </span>
+                <span *ngIf="col.field !== 'estado'">
+                    {{ getValue(item, col.field) }}
+                </span>
+            </td>
+            <td *ngIf="showActions">
+                <button (click)="edit.emit(item)">Editar</button> |
+                <button (click)="delete.emit(item)">Eliminar</button>
+            </td>
+        </tr>
+    </tbody>
+
+    <tbody *ngIf="data.length === 0">
+        <tr>
+            <td [attr.colspan]="columns.length + (showActions ? 1 : 0)">
+                No hay datos disponibles
+            </td>
+        </tr>
+    </tbody>
+</table>

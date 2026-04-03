@@ -1,0 +1,2444 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>FP.Dual.BackEnd</name>
+    </assembly>
+    <members>
+        <member name="T:AddEventCommand">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:AddEventCommand.Model">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:AddEventCommand.#ctor(FP.Dual.BackEnd.Core.Domain.Models.EventModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+        </member>
+        <member name="T:DeleteEventCommand">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:DeleteEventCommand.Id">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:DeleteEventCommand.#ctor(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+        </member>
+        <member name="T:UpdateEventCommand">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:UpdateEventCommand.Model">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:UpdateEventCommand.#ctor(FP.Dual.BackEnd.Core.Domain.Models.EventModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+        </member>
+        <member name="T:AddLocationCommand">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:AddLocationCommand.Model">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:AddLocationCommand.#ctor(FP.Dual.BackEnd.Core.Domain.Models.LocationModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+        </member>
+        <member name="T:DeleteLocationCommand">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:DeleteLocationCommand.Id">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:DeleteLocationCommand.#ctor(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+        </member>
+        <member name="T:UpdateLocationCommand">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:UpdateLocationCommand.Model">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:UpdateLocationCommand.#ctor(FP.Dual.BackEnd.Core.Domain.Models.LocationModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+        </member>
+        <member name="T:AddTrailerCommand">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:AddTrailerCommand.Model">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:AddTrailerCommand.#ctor(TrailerModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+        </member>
+        <member name="T:DeleteTrailerCommand">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:DeleteTrailerCommand.Id">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:DeleteTrailerCommand.#ctor(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+        </member>
+        <member name="T:UpdateTrailerCommand">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:UpdateTrailerCommand.Model">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:UpdateTrailerCommand.#ctor(TrailerModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+        </member>
+        <member name="T:FP.Dual.BackEnd.Core.Application.Commands.Vehicle.AddVehicleCommand">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Application.Commands.Vehicle.AddVehicleCommand.Model">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Core.Application.Commands.Vehicle.AddVehicleCommand.#ctor(FP.Dual.BackEnd.Core.Domain.Models.VehicleModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+        </member>
+        <member name="T:FP.Dual.BackEnd.Core.Business.Services.AuthService">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Core.Business.Services.AuthService.#ctor(Microsoft.Extensions.Configuration.IConfiguration)">
+            <summary>
+            
+            </summary>
+            <param name="configuration"></param>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Core.Business.Services.AuthService.LoginAsync(System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="userName"></param>
+            <param name="password"></param>
+            <returns></returns>
+            <exception cref="T:System.UnauthorizedAccessException"></exception>
+        </member>
+        <member name="T:FP.Dual.BackEnd.Core.Business.Services.BlobStorageService">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Core.Business.Services.BlobStorageService.#ctor(Microsoft.Extensions.Configuration.IConfiguration)">
+            <summary>
+            
+            </summary>
+            <param name="configuration"></param>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Core.Business.Services.BlobStorageService.DeleteImageAsync(System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="fileName"></param>
+            <param name="containerName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Core.Business.Services.BlobStorageService.GetImageUrlAsync(System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="fileName"></param>
+            <param name="containerName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Core.Business.Services.BlobStorageService.ImageExistsAsync(System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="fileName"></param>
+            <param name="containerName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Core.Business.Services.BlobStorageService.UploadImageAsync(System.IO.Stream,System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="fileStream"></param>
+            <param name="fileName"></param>
+            <param name="containerName"></param>
+            <returns></returns>
+        </member>
+        <member name="T:FP.Dual.BackEnd.Core.Domain.Interfaces.Services.IVehicleHubClient">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Core.Domain.Interfaces.Services.IVehicleHubClient.VehicleCreated(FP.Dual.BackEnd.Core.Domain.Models.Notifications.VehicleNotificationModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Core.Domain.Interfaces.Services.IVehicleHubClient.VehicleUpdated(FP.Dual.BackEnd.Core.Domain.Models.Notifications.VehicleNotificationModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Core.Domain.Interfaces.Services.IVehicleHubClient.VehicleDeleted(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="vehicleId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Core.Domain.Interfaces.Services.IVehicleHubClient.TrailerAssigned(FP.Dual.BackEnd.Core.Domain.Models.Notifications.AssignmentNotificationModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Core.Domain.Interfaces.Services.IVehicleHubClient.TrailerUnassigned(FP.Dual.BackEnd.Core.Domain.Models.Notifications.AssignmentNotificationModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Core.Domain.Interfaces.Services.IVehicleHubClient.TrailerCreated(FP.Dual.BackEnd.Core.Domain.Models.Notifications.TrailerNotificationModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Core.Domain.Interfaces.Services.IVehicleHubClient.TrailerUpdated(FP.Dual.BackEnd.Core.Domain.Models.Notifications.TrailerNotificationModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Core.Domain.Interfaces.Services.IVehicleHubClient.TrailerDeleted(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="trailerId"></param>
+            <returns></returns>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.Notifications.AssignmentNotificationModel.Action">
+            <summary>
+            Assigned | Unassigned
+            </summary>
+        </member>
+        <member name="T:FP.Dual.BackEnd.Core.Domain.Models.Notifications.TrailerNotificationModel">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.Notifications.TrailerNotificationModel.TrailerId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.Notifications.TrailerNotificationModel.Matricula">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.Notifications.TrailerNotificationModel.PesoMax">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.Notifications.TrailerNotificationModel.Action">
+            <summary>
+            Created | Updated | Deleted
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.Notifications.TrailerNotificationModel.Timestamp">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:FP.Dual.BackEnd.Core.Domain.Models.Notifications.VehicleNotificationModel">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.Notifications.VehicleNotificationModel.VehicleId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.Notifications.VehicleNotificationModel.Matricula">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.Notifications.VehicleNotificationModel.Tipo">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.Notifications.VehicleNotificationModel.Action">
+            <summary>
+            Created | Updated | Deleted
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.Notifications.VehicleNotificationModel.Timestamp">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:FP.Dual.BackEnd.Core.Domain.Models.EventModel">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.EventModel.EventId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.EventModel.Title">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.EventModel.Start">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.EventModel.End">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.EventModel.Location">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:FP.Dual.BackEnd.Core.Domain.Models.LocationModel">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.LocationModel.LocationId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.LocationModel.Nombre">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.LocationModel.Direccion">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.LocationModel.LatLon">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:FP.Dual.BackEnd.Core.Domain.Models.UpdateThumbnailRequest">
+            <summary>
+            Request para actualizar thumbnail URL
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.UpdateThumbnailRequest.ThumbnailUrl">
+            <summary>
+            URL del thumbnail generado
+            </summary>
+        </member>
+        <member name="T:FP.Dual.BackEnd.Core.Domain.Models.VehicleModel">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.VehicleModel.VehicleId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.VehicleModel.Matricula">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.VehicleModel.Tipo">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.VehicleModel.TrailerId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.VehicleModel.ImageUrl">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FP.Dual.BackEnd.Core.Domain.Models.VehicleModel.ThumbnailUrl">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:FP.Dual.BackEnd.Business.Registration.BusinessRegistration">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Business.Registration.BusinessRegistration.AddBusiness(Microsoft.Extensions.DependencyInjection.IServiceCollection)">
+            <summary>
+            
+            </summary>
+            <param name="services"></param>
+            <returns></returns>
+        </member>
+        <member name="T:FP.Dual.BackEnd.Business.Services.TrailerService">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Business.Services.TrailerService.#ctor(MediatR.IMediator,FP.Dual.BackEnd.Domain.Repositories.ITrailerRepository)">
+            <summary>
+            
+            </summary>
+            <param name="mediator"></param>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Business.Services.TrailerService.GetAllAsync">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Business.Services.TrailerService.GetByIdAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Business.Services.TrailerService.CreateAsync(TrailerModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Business.Services.TrailerService.UpdateAsync(TrailerModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Business.Services.TrailerService.DeleteAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Business.Services.TrailerService.UpdateImageUrlAsync(System.Int32,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="trailerId"></param>
+            <param name="imageUrl"></param>
+            <returns></returns>
+        </member>
+        <member name="T:FP.Dual.BackEnd.Domain.Repositories.ITrailerRepository">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Repositories.ITrailerRepository.GetAllAsync">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Repositories.ITrailerRepository.GetByIdAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Repositories.ITrailerRepository.CreateAsync(Trailer)">
+            <summary>
+            
+            </summary>
+            <param name="entity"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Repositories.ITrailerRepository.UpdateAsync(Trailer)">
+            <summary>
+            
+            </summary>
+            <param name="entity"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Repositories.ITrailerRepository.DeleteAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Repositories.ITrailerRepository.SaveChangesAsync">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Repositories.ITrailerRepository.UpdateImageUrlAsync(System.Int32,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="trailerId"></param>
+            <param name="imageUrl"></param>
+            <returns></returns>
+        </member>
+        <member name="T:FP.Dual.BackEnd.Domain.Services.IBlobStorageService">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Services.IBlobStorageService.UploadImageAsync(System.IO.Stream,System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Services.IBlobStorageService.DeleteImageAsync(System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Services.IBlobStorageService.GetImageUrlAsync(System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Services.IBlobStorageService.ImageExistsAsync(System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:FP.Dual.BackEnd.Domain.Services.IEventService">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Services.IEventService.GetAllAsync">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Services.IEventService.GetByIdAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Services.IEventService.CreateAsync(FP.Dual.BackEnd.Core.Domain.Models.EventModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Services.IEventService.UpdateAsync(FP.Dual.BackEnd.Core.Domain.Models.EventModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Services.IEventService.DeleteAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="T:FP.Dual.BackEnd.Domain.Services.ILocationService">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Services.ILocationService.GetAllAsync">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Services.ILocationService.GetByIdAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Services.ILocationService.CreateAsync(FP.Dual.BackEnd.Core.Domain.Models.LocationModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Services.ILocationService.UpdateAsync(FP.Dual.BackEnd.Core.Domain.Models.LocationModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Services.ILocationService.DeleteAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="T:FP.Dual.BackEnd.Domain.Services.IVehicleService">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Services.IVehicleService.GetAllAsync">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Services.IVehicleService.GetByIdAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Services.IVehicleService.CreateAsync(FP.Dual.BackEnd.Core.Domain.Models.VehicleModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Services.IVehicleService.UpdateAsync(FP.Dual.BackEnd.Core.Domain.Models.VehicleModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Services.IVehicleService.DeleteAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="T:FP.Dual.BackEnd.Domain.Service.ITrailerService">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Service.ITrailerService.GetAllAsync">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Service.ITrailerService.GetByIdAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Service.ITrailerService.CreateAsync(TrailerModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Service.ITrailerService.UpdateAsync(TrailerModel)">
+            <summary>
+            
+            </summary>
+            <param name="trailer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Service.ITrailerService.DeleteAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Domain.Service.ITrailerService.UpdateImageUrlAsync(System.Int32,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="trailerId"></param>
+            <param name="imageUrl"></param>
+            <returns></returns>
+        </member>
+        <member name="T:FP.Dual.BackEnd.Infrastructure.Registration.InfrastructureRegistration">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:FP.Dual.BackEnd.Infrastructure.Registration.InfrastructureRegistration.AddInfrastructure(Microsoft.Extensions.DependencyInjection.IServiceCollection)">
+            <summary>
+            
+            </summary>
+            <param name="services"></param>
+            <returns></returns>
+        </member>
+        <member name="T:DeleteVehicleCommand">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:DeleteVehicleCommand.Id">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:DeleteVehicleCommand.#ctor(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+        </member>
+        <member name="T:UpdateVehicleCommand">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:UpdateVehicleCommand.Model">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:UpdateVehicleCommand.#ctor(FP.Dual.BackEnd.Core.Domain.Models.VehicleModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+        </member>
+        <member name="T:AddEventHandler">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:AddEventHandler.#ctor(IEventRepository,AutoMapper.IMapper)">
+            <summary>
+            
+            </summary>
+            <param name="repo"></param>
+            <param name="mapper"></param>
+        </member>
+        <member name="M:AddEventHandler.Handle(AddEventCommand,System.Threading.CancellationToken)">
+            <summary>
+            
+            </summary>
+            <param name="request"></param>
+            <param name="ct"></param>
+            <returns></returns>
+        </member>
+        <member name="T:DeleteEventHandler">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:DeleteEventHandler.#ctor(IEventRepository)">
+            <summary>
+            
+            </summary>
+            <param name="repo"></param>
+        </member>
+        <member name="M:DeleteEventHandler.Handle(DeleteEventCommand,System.Threading.CancellationToken)">
+            <summary>
+            
+            </summary>
+            <param name="request"></param>
+            <param name="ct"></param>
+            <returns></returns>
+        </member>
+        <member name="T:GetAllEventHandler">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:GetAllEventHandler.#ctor(IEventRepository,AutoMapper.IMapper)">
+            <summary>
+            
+            </summary>
+            <param name="repo"></param>
+            <param name="mapper"></param>
+        </member>
+        <member name="M:GetAllEventHandler.Handle(GetAllEventQuery,System.Threading.CancellationToken)">
+            <summary>
+            
+            </summary>
+            <param name="request"></param>
+            <param name="ct"></param>
+            <returns></returns>
+        </member>
+        <member name="T:GetEventByIdHandler">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:GetEventByIdHandler.#ctor(IEventRepository,AutoMapper.IMapper)">
+            <summary>
+            
+            </summary>
+            <param name="repo"></param>
+            <param name="mapper"></param>
+        </member>
+        <member name="M:GetEventByIdHandler.Handle(GetEventByIdQuery,System.Threading.CancellationToken)">
+            <summary>
+            
+            </summary>
+            <param name="request"></param>
+            <param name="ct"></param>
+            <returns></returns>
+        </member>
+        <member name="T:UpdateEventHandler">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:UpdateEventHandler.#ctor(IEventRepository,AutoMapper.IMapper)">
+            <summary>
+            
+            </summary>
+            <param name="repo"></param>
+            <param name="mapper"></param>
+        </member>
+        <member name="M:UpdateEventHandler.Handle(UpdateEventCommand,System.Threading.CancellationToken)">
+            <summary>
+            
+            </summary>
+            <param name="request"></param>
+            <param name="ct"></param>
+            <returns></returns>
+        </member>
+        <member name="T:AddLocationHandler">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:AddLocationHandler.#ctor(ILocationRepository,AutoMapper.IMapper)">
+            <summary>
+            
+            </summary>
+            <param name="repo"></param>
+            <param name="mapper"></param>
+        </member>
+        <member name="M:AddLocationHandler.Handle(AddLocationCommand,System.Threading.CancellationToken)">
+            <summary>
+            
+            </summary>
+            <param name="request"></param>
+            <param name="ct"></param>
+            <returns></returns>
+        </member>
+        <member name="T:DeleteLocationHandler">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:DeleteLocationHandler.#ctor(ILocationRepository)">
+            <summary>
+            
+            </summary>
+            <param name="repo"></param>
+        </member>
+        <member name="M:DeleteLocationHandler.Handle(DeleteLocationCommand,System.Threading.CancellationToken)">
+            <summary>
+            
+            </summary>
+            <param name="request"></param>
+            <param name="ct"></param>
+            <returns></returns>
+        </member>
+        <member name="T:GetAllLocationHandler">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:GetAllLocationHandler.#ctor(ILocationRepository,AutoMapper.IMapper)">
+            <summary>
+            
+            </summary>
+            <param name="repo"></param>
+            <param name="mapper"></param>
+        </member>
+        <member name="M:GetAllLocationHandler.Handle(GetAllLocationQuery,System.Threading.CancellationToken)">
+            <summary>
+            
+            </summary>
+            <param name="request"></param>
+            <param name="ct"></param>
+            <returns></returns>
+        </member>
+        <member name="T:GetLocationByIdHandler">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:GetLocationByIdHandler.#ctor(ILocationRepository,AutoMapper.IMapper)">
+            <summary>
+            
+            </summary>
+            <param name="repo"></param>
+            <param name="mapper"></param>
+        </member>
+        <member name="M:GetLocationByIdHandler.Handle(GetLocationByIdQuery,System.Threading.CancellationToken)">
+            <summary>
+            
+            </summary>
+            <param name="request"></param>
+            <param name="ct"></param>
+            <returns></returns>
+        </member>
+        <member name="T:UpdateLocationHandler">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:UpdateLocationHandler.#ctor(ILocationRepository,AutoMapper.IMapper)">
+            <summary>
+            
+            </summary>
+            <param name="repo"></param>
+            <param name="mapper"></param>
+        </member>
+        <member name="M:UpdateLocationHandler.Handle(UpdateLocationCommand,System.Threading.CancellationToken)">
+            <summary>
+            
+            </summary>
+            <param name="request"></param>
+            <param name="ct"></param>
+            <returns></returns>
+        </member>
+        <member name="T:AddTrailerHandler">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:AddTrailerHandler.#ctor(FP.Dual.BackEnd.Domain.Repositories.ITrailerRepository,AutoMapper.IMapper)">
+            <summary>
+            
+            </summary>
+            <param name="repo"></param>
+            <param name="mapper"></param>
+        </member>
+        <member name="M:AddTrailerHandler.Handle(AddTrailerCommand,System.Threading.CancellationToken)">
+            <summary>
+            
+            </summary>
+            <param name="request"></param>
+            <param name="ct"></param>
+            <returns></returns>
+        </member>
+        <member name="T:DeleteTrailerHandler">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:DeleteTrailerHandler.#ctor(FP.Dual.BackEnd.Domain.Repositories.ITrailerRepository)">
+            <summary>
+            
+            </summary>
+            <param name="repo"></param>
+        </member>
+        <member name="M:DeleteTrailerHandler.Handle(DeleteTrailerCommand,System.Threading.CancellationToken)">
+            <summary>
+            
+            </summary>
+            <param name="request"></param>
+            <param name="ct"></param>
+            <returns></returns>
+        </member>
+        <member name="T:GetAllTrailerHandler">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:GetAllTrailerHandler.#ctor(FP.Dual.BackEnd.Domain.Repositories.ITrailerRepository,AutoMapper.IMapper)">
+            <summary>
+            
+            </summary>
+            <param name="repo"></param>
+            <param name="mapper"></param>
+        </member>
+        <member name="M:GetAllTrailerHandler.Handle(GetAllTrailerQuery,System.Threading.CancellationToken)">
+            <summary>
+            
+            </summary>
+            <param name="request"></param>
+            <param name="ct"></param>
+            <returns></returns>
+        </member>
+        <member name="T:GetTrailerByIdHandler">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:GetTrailerByIdHandler.#ctor(FP.Dual.BackEnd.Domain.Repositories.ITrailerRepository,AutoMapper.IMapper)">
+            <summary>
+            
+            </summary>
+            <param name="repo"></param>
+            <param name="mapper"></param>
+        </member>
+        <member name="M:GetTrailerByIdHandler.Handle(GetTrailerByIdQuery,System.Threading.CancellationToken)">
+            <summary>
+            
+            </summary>
+            <param name="request"></param>
+            <param name="ct"></param>
+            <returns></returns>
+        </member>
+        <member name="T:UpdateTrailerHandler">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:UpdateTrailerHandler.#ctor(FP.Dual.BackEnd.Domain.Repositories.ITrailerRepository,AutoMapper.IMapper)">
+            <summary>
+            
+            </summary>
+            <param name="repo"></param>
+            <param name="mapper"></param>
+        </member>
+        <member name="M:UpdateTrailerHandler.Handle(UpdateTrailerCommand,System.Threading.CancellationToken)">
+            <summary>
+            
+            </summary>
+            <param name="request"></param>
+            <param name="ct"></param>
+            <returns></returns>
+        </member>
+        <member name="T:AddVehicleHandler">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:AddVehicleHandler.#ctor(IVehicleRepository,FP.Dual.BackEnd.Domain.Repositories.ITrailerRepository,AutoMapper.IMapper)">
+            <summary>
+            
+            </summary>
+            <param name="vehicleRepo"></param>
+            <param name="trailerRepo"></param>
+            <param name="mapper"></param>
+        </member>
+        <member name="M:AddVehicleHandler.Handle(FP.Dual.BackEnd.Core.Application.Commands.Vehicle.AddVehicleCommand,System.Threading.CancellationToken)">
+            <summary>
+            
+            </summary>
+            <param name="request"></param>
+            <param name="ct"></param>
+            <returns></returns>
+            <exception cref="T:System.Exception"></exception>
+        </member>
+        <member name="T:DeleteVehicleHandler">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:DeleteVehicleHandler.#ctor(IVehicleRepository,FP.Dual.BackEnd.Domain.Repositories.ITrailerRepository)">
+            <summary>
+            
+            </summary>
+            <param name="vehicleRepo"></param>
+            <param name="trailerRepo"></param>
+        </member>
+        <member name="M:DeleteVehicleHandler.Handle(DeleteVehicleCommand,System.Threading.CancellationToken)">
+            <summary>
+            
+            </summary>
+            <param name="request"></param>
+            <param name="ct"></param>
+            <returns></returns>
+            <exception cref="T:System.Exception"></exception>
+        </member>
+        <member name="T:GetAllVehiclesHandler">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:GetAllVehiclesHandler.#ctor(IVehicleRepository,AutoMapper.IMapper)">
+            <summary>
+            
+            </summary>
+            <param name="repo"></param>
+            <param name="mapper"></param>
+        </member>
+        <member name="M:GetAllVehiclesHandler.Handle(GetAllVehiclesQuery,System.Threading.CancellationToken)">
+            <summary>
+            
+            </summary>
+            <param name="request"></param>
+            <param name="ct"></param>
+            <returns></returns>
+        </member>
+        <member name="T:GetVehicleByIdHandler">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:GetVehicleByIdHandler.#ctor(IVehicleRepository,AutoMapper.IMapper)">
+            <summary>
+            
+            </summary>
+            <param name="repo"></param>
+            <param name="mapper"></param>
+        </member>
+        <member name="M:GetVehicleByIdHandler.Handle(GetVehicleByIdQuery,System.Threading.CancellationToken)">
+            <summary>
+            
+            </summary>
+            <param name="request"></param>
+            <param name="ct"></param>
+            <returns></returns>
+        </member>
+        <member name="T:UpdateVehicleHandler">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:UpdateVehicleHandler.#ctor(IVehicleRepository,FP.Dual.BackEnd.Domain.Repositories.ITrailerRepository,AutoMapper.IMapper)">
+            <summary>
+            
+            </summary>
+            <param name="vehicleRepo"></param>
+            <param name="trailerRepo"></param>
+            <param name="mapper"></param>
+        </member>
+        <member name="M:UpdateVehicleHandler.Handle(UpdateVehicleCommand,System.Threading.CancellationToken)">
+            <summary>
+            
+            </summary>
+            <param name="request"></param>
+            <param name="ct"></param>
+            <returns></returns>
+            <exception cref="T:System.Exception"></exception>
+        </member>
+        <member name="T:Core.Application.Hubs.VehicleHub">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Core.Application.Hubs.VehicleHub.#ctor(Microsoft.Extensions.Logging.ILogger{Core.Application.Hubs.VehicleHub})">
+            <summary>
+            
+            </summary>
+            <param name="logger"></param>
+        </member>
+        <member name="M:Core.Application.Hubs.VehicleHub.OnConnectedAsync">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Core.Application.Hubs.VehicleHub.OnDisconnectedAsync(System.Exception)">
+            <summary>
+            
+            </summary>
+            <param name="exception"></param>
+            <returns></returns>
+        </member>
+        <member name="T:EventMapper">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:EventMapper.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:LocationMapper">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:LocationMapper.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:TrailerMapper">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:TrailerMapper.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:VehicleMapper">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:VehicleMapper.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:EventProfile">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:EventProfile.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:LocationProfile">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:LocationProfile.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:TrailerProfile">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:TrailerProfile.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:VehicleProfile">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:VehicleProfile.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:GetAllEventQuery">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:GetEventByIdQuery">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:GetEventByIdQuery.Id">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:GetEventByIdQuery.#ctor(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+        </member>
+        <member name="T:GetAllLocationQuery">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:GetLocationByIdQuery">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:GetLocationByIdQuery.Id">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:GetLocationByIdQuery.#ctor(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+        </member>
+        <member name="T:GetAllTrailerQuery">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:GetTrailerByIdQuery">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:GetTrailerByIdQuery.Id">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:GetTrailerByIdQuery.#ctor(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+        </member>
+        <member name="T:GetAllVehiclesQuery">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:GetVehicleByIdQuery">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:GetVehicleByIdQuery.Id">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:GetVehicleByIdQuery.#ctor(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+        </member>
+        <member name="T:EventService">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:EventService.#ctor(MediatR.IMediator)">
+            <summary>
+            
+            </summary>
+            <param name="mediator"></param>
+        </member>
+        <member name="M:EventService.GetAllAsync">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:EventService.GetByIdAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EventService.CreateAsync(FP.Dual.BackEnd.Core.Domain.Models.EventModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EventService.UpdateAsync(FP.Dual.BackEnd.Core.Domain.Models.EventModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EventService.DeleteAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="T:LocationService">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:LocationService.#ctor(MediatR.IMediator)">
+            <summary>
+            
+            </summary>
+            <param name="mediator"></param>
+        </member>
+        <member name="M:LocationService.GetAllAsync">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:LocationService.GetByIdAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:LocationService.CreateAsync(FP.Dual.BackEnd.Core.Domain.Models.LocationModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:LocationService.UpdateAsync(FP.Dual.BackEnd.Core.Domain.Models.LocationModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:LocationService.DeleteAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="T:VehicleService">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:VehicleService.#ctor(MediatR.IMediator)">
+            <summary>
+            
+            </summary>
+            <param name="mediator"></param>
+        </member>
+        <member name="M:VehicleService.GetAllAsync">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:VehicleService.GetByIdAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:VehicleService.CreateAsync(FP.Dual.BackEnd.Core.Domain.Models.VehicleModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:VehicleService.UpdateAsync(FP.Dual.BackEnd.Core.Domain.Models.VehicleModel)">
+            <summary>
+            
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:VehicleService.DeleteAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="T:BaseEntity">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:BaseEntity.Enabled">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:BaseEntity.IUser">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:BaseEntity.IDate">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:BaseEntity.UUser">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:BaseEntity.UDate">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:BaseEntity.IComments">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:BaseEntity.UComments">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Event">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Event.EventId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Event.Title">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Event.Start">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Event.End">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Event.Location">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Location">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Location.LocationId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Location.Nombre">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Location.Direccion">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Location.LatLon">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:TokenEntity">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:TokenEntity.TokenId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:TokenEntity.User">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:TokenEntity.Password">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Trailer">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Trailer.TrailerId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Trailer.Matricula">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Trailer.PesoMax">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Trailer.Disponible">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Trailer.ImageUrl">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Trailer.ThumbnailUrl">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:UsersStore">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:UsersStore.Users">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Vehicle">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Vehicle.VehicleId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Vehicle.Matricula">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Vehicle.Tipo">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Vehicle.TrailerId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Vehicle.ImageUrl">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Vehicle.ThumbnailUrl">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:IEventRepository">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:IEventRepository.GetAllAsync">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:IEventRepository.GetByIdAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:IEventRepository.CreateAsync(Event)">
+            <summary>
+            
+            </summary>
+            <param name="entity"></param>
+            <returns></returns>
+        </member>
+        <member name="M:IEventRepository.UpdateAsync(Event)">
+            <summary>
+            
+            </summary>
+            <param name="entity"></param>
+            <returns></returns>
+        </member>
+        <member name="M:IEventRepository.DeleteAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="T:ILocationRepository">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:ILocationRepository.GetAllAsync">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:ILocationRepository.GetByIdAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ILocationRepository.CreateAsync(Location)">
+            <summary>
+            
+            </summary>
+            <param name="entity"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ILocationRepository.UpdateAsync(Location)">
+            <summary>
+            
+            </summary>
+            <param name="entity"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ILocationRepository.DeleteAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="T:ITokenRepository">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:ITokenRepository.GetByUserAsync(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="user"></param>
+            <returns></returns>
+        </member>
+        <member name="T:IVehicleRepository">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:IVehicleRepository.GetAllAsync">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:IVehicleRepository.GetByIdAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:IVehicleRepository.CreateAsync(Vehicle)">
+            <summary>
+            
+            </summary>
+            <param name="entity"></param>
+            <returns></returns>
+        </member>
+        <member name="M:IVehicleRepository.UpdateAsync(Vehicle)">
+            <summary>
+            
+            </summary>
+            <param name="entity"></param>
+            <returns></returns>
+        </member>
+        <member name="M:IVehicleRepository.DeleteAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="T:IAuthService">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:IAuthService.LoginAsync(System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="user"></param>
+            <param name="password"></param>
+            <returns></returns>
+        </member>
+        <member name="T:ImageUploadRequest">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:ImageUploadRequest.File">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:LoginRequestModel">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LoginRequestModel.UserName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LoginRequestModel.Password">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:LoginResponseModel">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LoginResponseModel.Token">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:TrailerModel">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:TrailerModel.TrailerId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:TrailerModel.Matricula">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:TrailerModel.PesoMax">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:TrailerModel.Disponible">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:TrailerModel.ImageUrl">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:TrailerModel.ThumbnailUrl">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:FpDualDbContext">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:FpDualDbContext.#ctor(Microsoft.EntityFrameworkCore.DbContextOptions{FpDualDbContext})">
+            <summary>
+            
+            </summary>
+            <param name="options"></param>
+        </member>
+        <member name="P:FpDualDbContext.Vehicles">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FpDualDbContext.Trailers">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FpDualDbContext.Tokens">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FpDualDbContext.Events">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FpDualDbContext.Locations">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:FpDualDbContext.OnModelCreating(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <summary>
+            
+            </summary>
+            <param name="modelBuilder"></param>
+        </member>
+        <member name="T:EventRepository">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:EventRepository.#ctor(FpDualDbContext)">
+            <summary>
+            
+            </summary>
+            <param name="db"></param>
+        </member>
+        <member name="M:EventRepository.GetAllAsync">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:EventRepository.GetByIdAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EventRepository.CreateAsync(Event)">
+            <summary>
+            
+            </summary>
+            <param name="entity"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EventRepository.UpdateAsync(Event)">
+            <summary>
+            
+            </summary>
+            <param name="entity"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EventRepository.DeleteAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="T:LocationRepository">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:LocationRepository.#ctor(FpDualDbContext)">
+            <summary>
+            
+            </summary>
+            <param name="db"></param>
+        </member>
+        <member name="M:LocationRepository.GetAllAsync">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:LocationRepository.GetByIdAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:LocationRepository.CreateAsync(Location)">
+            <summary>
+            
+            </summary>
+            <param name="entity"></param>
+            <returns></returns>
+        </member>
+        <member name="M:LocationRepository.UpdateAsync(Location)">
+            <summary>
+            
+            </summary>
+            <param name="entity"></param>
+            <returns></returns>
+        </member>
+        <member name="M:LocationRepository.DeleteAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="T:TokenRepository">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:TokenRepository.#ctor(FpDualDbContext)">
+            <summary>
+            
+            </summary>
+            <param name="db"></param>
+        </member>
+        <member name="M:TokenRepository.GetByUserAsync(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="user"></param>
+            <returns></returns>
+        </member>
+        <member name="T:TrailerRepository">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:TrailerRepository.#ctor(FpDualDbContext)">
+            <summary>
+            
+            </summary>
+            <param name="db"></param>
+        </member>
+        <member name="M:TrailerRepository.GetAllAsync">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:TrailerRepository.GetByIdAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TrailerRepository.CreateAsync(Trailer)">
+            <summary>
+            
+            </summary>
+            <param name="entity"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TrailerRepository.UpdateAsync(Trailer)">
+            <summary>
+            
+            </summary>
+            <param name="entity"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TrailerRepository.DeleteAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TrailerRepository.SaveChangesAsync">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:TrailerRepository.UpdateImageUrlAsync(System.Int32,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="trailerId"></param>
+            <param name="imageUrl"></param>
+            <returns></returns>
+            <exception cref="T:System.Exception"></exception>
+        </member>
+        <member name="T:VehicleRepository">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:VehicleRepository.#ctor(FpDualDbContext)">
+            <summary>
+            
+            </summary>
+            <param name="db"></param>
+        </member>
+        <member name="M:VehicleRepository.GetAllAsync">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:VehicleRepository.GetByIdAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:VehicleRepository.CreateAsync(Vehicle)">
+            <summary>
+            
+            </summary>
+            <param name="entity"></param>
+            <returns></returns>
+        </member>
+        <member name="M:VehicleRepository.UpdateAsync(Vehicle)">
+            <summary>
+            
+            </summary>
+            <param name="entity"></param>
+            <returns></returns>
+        </member>
+        <member name="M:VehicleRepository.DeleteAsync(System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="T:EventController">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:EventController.#ctor(FP.Dual.BackEnd.Domain.Services.IEventService)">
+            <summary>
+            
+            </summary>
+            <param name="service"></param>
+        </member>
+        <member name="M:EventController.GetAll">
+            <summary>
+            Obtener todos los eventos
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:EventController.Get(System.Int32)">
+            <summary>
+            Obtener eventos por id
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EventController.Create(FP.Dual.BackEnd.Core.Domain.Models.EventModel)">
+            <summary>
+            Crear nuevos eventos
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EventController.Update(FP.Dual.BackEnd.Core.Domain.Models.EventModel)">
+            <summary>
+            Modificar eventos
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EventController.Delete(System.Int32)">
+            <summary>
+            Borrar eventos por id
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="T:ImageController">
+            <summary>
+            Controlador para gestión de imágenes de vehículos y trailers
+            </summary>
+        </member>
+        <member name="M:ImageController.UploadVehicleImage(System.Int32,ImageUploadRequest)">
+            <summary>
+            Subir imagen para vehículo
+            </summary>
+        </member>
+        <member name="M:ImageController.UpdateVehicleThumbnail(System.Int32,FP.Dual.BackEnd.Core.Domain.Models.UpdateThumbnailRequest)">
+            <summary>
+            Actualizar thumbnail URL para vehículo (usado por Azure Function)
+            </summary>
+        </member>
+        <member name="M:ImageController.DeleteVehicleImage(System.Int32)">
+            <summary>
+            Borrar imagen de vehículo
+            </summary>
+        </member>
+        <member name="M:ImageController.GetVehicleImage(System.Int32)">
+            <summary>
+            Obtener imagen de vehículo
+            </summary>
+        </member>
+        <member name="M:ImageController.UploadTrailerImage(System.Int32,ImageUploadRequest)">
+            <summary>
+            Subir imagen para trailer
+            </summary>
+        </member>
+        <member name="M:ImageController.UpdateTrailerThumbnail(System.Int32,FP.Dual.BackEnd.Core.Domain.Models.UpdateThumbnailRequest)">
+            <summary>
+            Actualizar thumbnail URL para trailer (usado por Azure Function)
+            </summary>
+        </member>
+        <member name="M:ImageController.DeleteTrailerImage(System.Int32)">
+            <summary>
+            Borrar imagen de trailer
+            </summary>
+        </member>
+        <member name="M:ImageController.GetTrailerImage(System.Int32)">
+            <summary>
+            Obtener imagen de trailer
+            </summary>
+        </member>
+        <member name="T:LocationController">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:LocationController.#ctor(FP.Dual.BackEnd.Domain.Services.ILocationService)">
+            <summary>
+            
+            </summary>
+            <param name="service"></param>
+        </member>
+        <member name="M:LocationController.GetAll">
+            <summary>
+            Obtener todas las localizaciones
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:LocationController.Get(System.Int32)">
+            <summary>
+            Obtener localizaciones por id
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:LocationController.Create(FP.Dual.BackEnd.Core.Domain.Models.LocationModel)">
+            <summary>
+            Crear nuevas localizaciones
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:LocationController.Update(FP.Dual.BackEnd.Core.Domain.Models.LocationModel)">
+            <summary>
+            Modificar localizaciones
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:LocationController.Delete(System.Int32)">
+            <summary>
+            Borrar localizaciones por id
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="T:TokenController">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:TokenController.#ctor(IAuthService)">
+            <summary>
+            
+            </summary>
+            <param name="authService"></param>
+        </member>
+        <member name="M:TokenController.Login(LoginRequestModel)">
+            <summary>
+            Comprobar si te hace login
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="T:TrailerController">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:TrailerController.#ctor(FP.Dual.BackEnd.Domain.Service.ITrailerService,Microsoft.AspNetCore.SignalR.IHubContext{Core.Application.Hubs.VehicleHub,FP.Dual.BackEnd.Core.Domain.Interfaces.Services.IVehicleHubClient})">
+            <summary>
+            
+            </summary>
+            <param name="service"></param>
+            <param name="hubContext"></param>
+        </member>
+        <member name="M:TrailerController.GetAll">
+            <summary>
+            Obtener todos los trailers
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:TrailerController.Get(System.Int32)">
+            <summary>
+            Obtener trailers por el id
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TrailerController.Create(TrailerModel)">
+            <summary>
+            Crear nuevos trailers
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TrailerController.Update(TrailerModel)">
+            <summary>
+            Modificar trailers
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TrailerController.Delete(System.Int32)">
+            <summary>
+            Borrar trailers por id
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="T:VehicleController">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:VehicleController.#ctor(FP.Dual.BackEnd.Domain.Services.IVehicleService,Microsoft.AspNetCore.SignalR.IHubContext{Core.Application.Hubs.VehicleHub,FP.Dual.BackEnd.Core.Domain.Interfaces.Services.IVehicleHubClient})">
+            <summary>
+            
+            </summary>
+            <param name="service"></param>
+            <param name="hubContext"></param>
+        </member>
+        <member name="M:VehicleController.GetAll">
+            <summary>
+            Obtener todos los vehiculos
+            </summary>
+        </member>
+        <member name="M:VehicleController.Get(System.Int32)">
+            <summary>
+            Obtener todos los vehiculos por id
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:VehicleController.Create(FP.Dual.BackEnd.Core.Domain.Models.VehicleModel)">
+            <summary>
+            Crear nuevos vehiculos
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:VehicleController.Update(FP.Dual.BackEnd.Core.Domain.Models.VehicleModel)">
+            <summary>
+            Modificar vehiculos
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+        <member name="M:VehicleController.Delete(System.Int32)">
+            <summary>
+            Borrar vehiculos por id
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

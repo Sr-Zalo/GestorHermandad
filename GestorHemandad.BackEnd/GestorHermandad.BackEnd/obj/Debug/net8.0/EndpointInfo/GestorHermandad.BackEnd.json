@@ -1,0 +1,476 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Hermandad API",
+    "description": "API para la gestión de la hermandad",
+    "version": "v1"
+  },
+  "paths": {
+    "/api/Hermano": {
+      "get": {
+        "tags": [
+          "Hermano"
+        ],
+        "summary": "Obtener hermanos paginados con búsqueda opcional",
+        "parameters": [
+          {
+            "name": "Page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "PageSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "Search",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SortField",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SortDirection",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Hermano"
+        ],
+        "summary": "Crear un nuevo hermano",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HermanoModel"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HermanoModel"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/HermanoModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Hermano"
+        ],
+        "summary": "Modificar los datos de un hermano",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HermanoModel"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HermanoModel"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/HermanoModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Hermano/{id}": {
+      "get": {
+        "tags": [
+          "Hermano"
+        ],
+        "summary": "Obtener un hermano por su identificador",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Hermano"
+        ],
+        "summary": "Eliminar lógicamente un hermano",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Recibo": {
+      "get": {
+        "tags": [
+          "Recibo"
+        ],
+        "summary": "Obtener recibos paginados con búsqueda opcional",
+        "parameters": [
+          {
+            "name": "Page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "PageSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "Search",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SortField",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SortDirection",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Recibo"
+        ],
+        "summary": "Crear un nuevo recibo",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReciboModel"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReciboModel"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReciboModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Recibo"
+        ],
+        "summary": "Modificar un recibo existente",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReciboModel"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReciboModel"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReciboModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Recibo/hermano/{hermanoId}": {
+      "get": {
+        "tags": [
+          "Recibo"
+        ],
+        "summary": "Obtener recibos paginados de un hermano",
+        "parameters": [
+          {
+            "name": "hermanoId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "Page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "PageSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "Search",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SortField",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SortDirection",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Recibo/{id}": {
+      "get": {
+        "tags": [
+          "Recibo"
+        ],
+        "summary": "Obtener un recibo por su identificador",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Recibo"
+        ],
+        "summary": "Eliminar lógicamente un recibo",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "HermanoModel": {
+        "type": "object",
+        "properties": {
+          "hermanoId": {
+            "type": "integer",
+            "description": "Identificador único del hermano",
+            "format": "int32"
+          },
+          "nombre": {
+            "type": "string",
+            "description": "Nombre del hermano",
+            "nullable": true
+          },
+          "apellidos": {
+            "type": "string",
+            "description": "Apellidos del hermano",
+            "nullable": true
+          },
+          "direccion": {
+            "type": "string",
+            "description": "Dirección del hermano",
+            "nullable": true
+          },
+          "iban": {
+            "type": "string",
+            "description": "IBAN de la cuenta bancaria del hermano",
+            "nullable": true
+          },
+          "dni": {
+            "type": "string",
+            "description": "DNI del hermano (opcional)",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false,
+        "description": "Modelo de transferencia de datos para Hermano"
+      },
+      "ReciboModel": {
+        "type": "object",
+        "properties": {
+          "reciboId": {
+            "type": "integer",
+            "description": "Identificador único del recibo",
+            "format": "int32"
+          },
+          "hermanoId": {
+            "type": "integer",
+            "description": "Identificador del hermano asociado",
+            "format": "int32"
+          },
+          "nombreHermano": {
+            "type": "string",
+            "description": "Nombre completo del hermano (para mostrar en listados)",
+            "nullable": true
+          },
+          "concepto": {
+            "type": "string",
+            "description": "Concepto del recibo",
+            "nullable": true
+          },
+          "importe": {
+            "type": "number",
+            "description": "Importe del recibo",
+            "format": "double"
+          },
+          "fechaEmision": {
+            "type": "string",
+            "description": "Fecha de emisión del recibo",
+            "format": "date-time"
+          },
+          "fechaPago": {
+            "type": "string",
+            "description": "Fecha de pago del recibo (null si está pendiente)",
+            "format": "date-time",
+            "nullable": true
+          },
+          "estado": {
+            "type": "integer",
+            "description": "Estado del recibo: 0=Pendiente, 1=Pagado, 2=Devuelto",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false,
+        "description": "Modelo de transferencia de datos para Recibo"
+      }
+    }
+  }
+}

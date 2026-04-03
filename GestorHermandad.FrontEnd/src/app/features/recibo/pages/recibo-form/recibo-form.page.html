@@ -1,0 +1,47 @@
+<div class="page-container">
+    <div class="form-card">
+        <h2>{{ editing ? 'Editar recibo' : 'Nuevo recibo' }}</h2>
+
+        <ng-container *ngIf="model">
+            <form (ngSubmit)="save()">
+                <div class="form-grid">
+
+                    <div class="form-field">
+                        <label>Hermano:</label>
+                        <select [(ngModel)]="model.hermanoId" name="hermanoId" [disabled]="editing">
+                            <option [ngValue]="0">Selecciona un hermano</option>
+                            <option *ngFor="let h of hermanos" [ngValue]="h.hermanoId">
+                                {{ h.apellidos }}, {{ h.nombre }}
+                            </option>
+                        </select>
+                    </div>
+
+                    <div class="form-field">
+                        <label>Concepto <small>(opcional)</small>:</label>
+                        <input [(ngModel)]="model.concepto" name="concepto" />
+                    </div>
+
+                    <div class="form-field">
+                        <label>Importe (€):</label>
+                        <input [(ngModel)]="model.importe" name="importe" type="number" step="0.01" min="0" />
+                    </div>
+
+                    <div class="form-field" *ngIf="editing">
+                        <label>Estado:</label>
+                        <select [(ngModel)]="model.estado" name="estado">
+                            <option [ngValue]="0">🕐 Pendiente</option>
+                            <option [ngValue]="1">✅ Pagado</option>
+                            <option [ngValue]="2">↩️ Devuelto</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="actions-row">
+                    <button type="submit" class="btn-primary">Guardar</button>
+                    <button type="button" (click)="volver()" class="btn-secondary">Volver</button>
+                </div>
+            </form>
+        </ng-container>
+    </div>
+</div>

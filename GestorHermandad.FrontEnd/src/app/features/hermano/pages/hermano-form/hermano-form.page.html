@@ -1,0 +1,43 @@
+<div class="page-container">
+    <div class="form-card">
+        <h2>{{ editing ? 'Editar hermano' : 'Nuevo hermano' }}</h2>
+
+        <ng-container *ngIf="model">
+            <form (ngSubmit)="save()">
+                <div class="form-grid">
+
+                    <div class="form-field">
+                        <label>Nombre:</label>
+                        <input [(ngModel)]="model.nombre" name="nombre" />
+                    </div>
+
+                    <div class="form-field">
+                        <label>Apellidos:</label>
+                        <input [(ngModel)]="model.apellidos" name="apellidos" />
+                    </div>
+
+                    <div class="form-field">
+                        <label>Dirección:</label>
+                        <input [(ngModel)]="model.direccion" name="direccion" />
+                    </div>
+
+                    <div class="form-field">
+                        <label>IBAN:</label>
+                        <input [(ngModel)]="model.iban" name="iban" maxlength="34" />
+                    </div>
+
+                    <div class="form-field">
+                        <label>DNI <small>(opcional)</small>:</label>
+                        <input [(ngModel)]="model.dni" name="dni" maxlength="9" />
+                    </div>
+
+                </div>
+
+                <div class="actions-row">
+                    <button type="submit" class="btn-primary">Guardar</button>
+                    <button type="button" (click)="volver()" class="btn-secondary">Volver</button>
+                </div>
+            </form>
+        </ng-container>
+    </div>
+</div>

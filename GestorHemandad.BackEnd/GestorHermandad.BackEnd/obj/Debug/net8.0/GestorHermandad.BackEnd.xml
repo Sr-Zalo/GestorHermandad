@@ -1,0 +1,846 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>GestorHermandad.BackEnd</name>
+    </assembly>
+    <members>
+        <member name="T:Hermandad.BackEnd.Core.Application.Commands.Hermano.AddHermanoCommand">
+            <summary>
+            Command para crear un nuevo hermano
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Application.Commands.Hermano.AddHermanoCommand.Model">
+            <summary>
+            Modelo con los datos del hermano a crear
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Commands.Hermano.AddHermanoCommand.#ctor(Hermandad.BackEnd.Core.Domain.Models.HermanoModel)">
+            <summary>
+            Constructor del command
+            </summary>
+            <param name="model">Modelo con los datos del hermano</param>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Application.Commands.Hermano.DeleteHermanoCommand">
+            <summary>
+            Command para eliminar lógicamente un hermano
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Application.Commands.Hermano.DeleteHermanoCommand.Id">
+            <summary>
+            Identificador del hermano a eliminar
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Commands.Hermano.DeleteHermanoCommand.#ctor(System.Int32)">
+            <summary>
+            Constructor del command
+            </summary>
+            <param name="id">Identificador del hermano</param>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Application.Commands.Hermano.UpdateHermanoCommand">
+            <summary>
+            Command para actualizar los datos de un hermano
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Application.Commands.Hermano.UpdateHermanoCommand.Model">
+            <summary>
+            Modelo con los datos actualizados del hermano
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Commands.Hermano.UpdateHermanoCommand.#ctor(Hermandad.BackEnd.Core.Domain.Models.HermanoModel)">
+            <summary>
+            Constructor del command
+            </summary>
+            <param name="model">Modelo con los datos actualizados</param>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Application.Commands.Recibo.AddReciboCommand">
+            <summary>
+            Command para crear un nuevo recibo
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Application.Commands.Recibo.AddReciboCommand.Model">
+            <summary>
+            Modelo con los datos del recibo a crear
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Commands.Recibo.AddReciboCommand.#ctor(Hermandad.BackEnd.Core.Domain.Models.ReciboModel)">
+            <summary>
+            Constructor del command
+            </summary>
+            <param name="model">Modelo con los datos del recibo</param>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Application.Commands.Recibo.DeleteReciboCommand">
+            <summary>
+            Command para eliminar lógicamente un recibo
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Application.Commands.Recibo.DeleteReciboCommand.Id">
+            <summary>
+            Identificador del recibo a eliminar
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Commands.Recibo.DeleteReciboCommand.#ctor(System.Int32)">
+            <summary>
+            Constructor del command
+            </summary>
+            <param name="id">Identificador del recibo</param>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Application.Commands.Recibo.UpdateReciboCommand">
+            <summary>
+            Command para actualizar un recibo existente
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Application.Commands.Recibo.UpdateReciboCommand.Model">
+            <summary>
+            Modelo con los datos actualizados del recibo
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Commands.Recibo.UpdateReciboCommand.#ctor(Hermandad.BackEnd.Core.Domain.Models.ReciboModel)">
+            <summary>
+            Constructor del command
+            </summary>
+            <param name="model">Modelo con los datos actualizados</param>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Application.Handlers.Hermano.AddHermanoHandler">
+            <summary>
+            Handler para crear un nuevo hermano
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Handlers.Hermano.AddHermanoHandler.#ctor(Hermandad.BackEnd.Core.Domain.Repositories.IHermanoRepository,AutoMapper.IMapper)">
+            <summary>
+            Constructor del handler
+            </summary>
+            <param name="hermanoRepo">Repositorio de hermanos</param>
+            <param name="mapper">Instancia del mapper</param>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Handlers.Hermano.AddHermanoHandler.Handle(Hermandad.BackEnd.Core.Application.Commands.Hermano.AddHermanoCommand,System.Threading.CancellationToken)">
+            <summary>
+            Maneja la creación de un nuevo hermano
+            </summary>
+            <param name="request">Command con los datos del hermano</param>
+            <param name="ct">Token de cancelación</param>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Application.Handlers.Hermano.DeleteHermanoHandler">
+            <summary>
+            Handler para eliminar lógicamente un hermano
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Handlers.Hermano.DeleteHermanoHandler.#ctor(Hermandad.BackEnd.Core.Domain.Repositories.IHermanoRepository,Hermandad.BackEnd.Core.Domain.Repositories.IReciboRepository)">
+            <summary>
+            Constructor del handler
+            </summary>
+            <param name="hermanoRepo">Repositorio de hermanos</param>
+            <param name="reciboRepo">Repositorio de recibos</param>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Handlers.Hermano.DeleteHermanoHandler.Handle(Hermandad.BackEnd.Core.Application.Commands.Hermano.DeleteHermanoCommand,System.Threading.CancellationToken)">
+            <summary>
+            Maneja la eliminación lógica de un hermano
+            </summary>
+            <param name="request">Command con el identificador del hermano</param>
+            <param name="ct">Token de cancelación</param>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Application.Handlers.Hermano.GetHermanoByIdHandler">
+            <summary>
+            Handler para obtener un hermano por su identificador
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Handlers.Hermano.GetHermanoByIdHandler.#ctor(Hermandad.BackEnd.Core.Domain.Repositories.IHermanoRepository,AutoMapper.IMapper)">
+            <summary>
+            Constructor del handler
+            </summary>
+            <param name="repo">Repositorio de hermanos</param>
+            <param name="mapper">Instancia del mapper</param>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Handlers.Hermano.GetHermanoByIdHandler.Handle(Hermandad.BackEnd.Core.Application.Queries.Hermano.GetHermanoByIdQuery,System.Threading.CancellationToken)">
+            <summary>
+            Maneja la obtención de un hermano por id
+            </summary>
+            <param name="request">Query con el identificador del hermano</param>
+            <param name="ct">Token de cancelación</param>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Application.Handlers.Hermano.GetHermanosPagedHandler">
+            <summary>
+            Handler para obtener hermanos paginados
+            </summary>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Application.Handlers.Hermano.UpdateHermanoHandler">
+            <summary>
+            Handler para actualizar los datos de un hermano
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Handlers.Hermano.UpdateHermanoHandler.#ctor(Hermandad.BackEnd.Core.Domain.Repositories.IHermanoRepository,AutoMapper.IMapper)">
+            <summary>
+            Constructor del handler
+            </summary>
+            <param name="hermanoRepo">Repositorio de hermanos</param>
+            <param name="mapper">Instancia del mapper</param>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Handlers.Hermano.UpdateHermanoHandler.Handle(Hermandad.BackEnd.Core.Application.Commands.Hermano.UpdateHermanoCommand,System.Threading.CancellationToken)">
+            <summary>
+            Maneja la actualización de un hermano
+            </summary>
+            <param name="request">Command con los datos actualizados</param>
+            <param name="ct">Token de cancelación</param>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Application.Handlers.Recibo.AddReciboHandler">
+            <summary>
+            Handler para crear un nuevo recibo
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Handlers.Recibo.AddReciboHandler.#ctor(Hermandad.BackEnd.Core.Domain.Repositories.IReciboRepository,Hermandad.BackEnd.Core.Domain.Repositories.IHermanoRepository,AutoMapper.IMapper)">
+            <summary>
+            Constructor del handler
+            </summary>
+            <param name="reciboRepo">Repositorio de recibos</param>
+            <param name="hermanoRepo">Repositorio de hermanos</param>
+            <param name="mapper">Instancia del mapper</param>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Handlers.Recibo.AddReciboHandler.Handle(Hermandad.BackEnd.Core.Application.Commands.Recibo.AddReciboCommand,System.Threading.CancellationToken)">
+            <summary>
+            Maneja la creación de un nuevo recibo
+            </summary>
+            <param name="request">Command con los datos del recibo</param>
+            <param name="ct">Token de cancelación</param>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Application.Handlers.Recibo.DeleteReciboHandler">
+            <summary>
+            Handler para eliminar lógicamente un recibo
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Handlers.Recibo.DeleteReciboHandler.#ctor(Hermandad.BackEnd.Core.Domain.Repositories.IReciboRepository)">
+            <summary>
+            Constructor del handler
+            </summary>
+            <param name="reciboRepo">Repositorio de recibos</param>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Handlers.Recibo.DeleteReciboHandler.Handle(Hermandad.BackEnd.Core.Application.Commands.Recibo.DeleteReciboCommand,System.Threading.CancellationToken)">
+            <summary>
+            Maneja la eliminación lógica de un recibo
+            </summary>
+            <param name="request">Command con el identificador del recibo</param>
+            <param name="ct">Token de cancelación</param>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Application.Handlers.Recibo.GetReciboByIdHandler">
+            <summary>
+            Handler para obtener un recibo por su identificador
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Handlers.Recibo.GetReciboByIdHandler.#ctor(Hermandad.BackEnd.Core.Domain.Repositories.IReciboRepository,AutoMapper.IMapper)">
+            <summary>
+            Constructor del handler
+            </summary>
+            <param name="repo">Repositorio de recibos</param>
+            <param name="mapper">Instancia del mapper</param>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Handlers.Recibo.GetReciboByIdHandler.Handle(Hermandad.BackEnd.Core.Application.Queries.Recibo.GetReciboByIdQuery,System.Threading.CancellationToken)">
+            <summary>
+            Maneja la obtención de un recibo por id
+            </summary>
+            <param name="request">Query con el identificador del recibo</param>
+            <param name="ct">Token de cancelación</param>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Application.Handlers.Recibo.GetRecibosByHermanoIdPagedHandler">
+            <summary>
+            Handler para obtener recibos paginados de un hermano
+            </summary>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Application.Handlers.Recibo.GetRecibosPagedHandler">
+            <summary>
+            Handler para obtener recibos paginados
+            </summary>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Application.Handlers.Recibo.UpdateReciboHandler">
+            <summary>
+            Handler para actualizar un recibo existente
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Handlers.Recibo.UpdateReciboHandler.#ctor(Hermandad.BackEnd.Core.Domain.Repositories.IReciboRepository,AutoMapper.IMapper)">
+            <summary>
+            Constructor del handler
+            </summary>
+            <param name="reciboRepo">Repositorio de recibos</param>
+            <param name="mapper">Instancia del mapper</param>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Handlers.Recibo.UpdateReciboHandler.Handle(Hermandad.BackEnd.Core.Application.Commands.Recibo.UpdateReciboCommand,System.Threading.CancellationToken)">
+            <summary>
+            Maneja la actualización de un recibo
+            </summary>
+            <param name="request">Command con los datos actualizados</param>
+            <param name="ct">Token de cancelación</param>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Application.Queries.Hermano.GetHermanoByIdQuery">
+            <summary>
+            Query para obtener un hermano por su identificador
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Application.Queries.Hermano.GetHermanoByIdQuery.Id">
+            <summary>
+            Identificador del hermano
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Queries.Hermano.GetHermanoByIdQuery.#ctor(System.Int32)">
+            <summary>
+            Constructor de la query
+            </summary>
+            <param name="id">Identificador del hermano</param>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Application.Queries.Hermano.GetHermanosPagedQuery">
+            <summary>
+            Query para obtener hermanos paginados
+            </summary>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Application.Queries.Recibo.GetReciboByIdQuery">
+            <summary>
+            Query para obtener un recibo por su identificador
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Application.Queries.Recibo.GetReciboByIdQuery.Id">
+            <summary>
+            Identificador del recibo
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Queries.Recibo.GetReciboByIdQuery.#ctor(System.Int32)">
+            <summary>
+            Constructor de la query
+            </summary>
+            <param name="id">Identificador del recibo</param>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Application.Queries.Recibo.GetRecibosByHermanoIdPagedQuery">
+            <summary>
+            Query para obtener recibos paginados de un hermano
+            </summary>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Application.Queries.Recibo.GetRecibosByHermanoIdQuery">
+            <summary>
+            Query para obtener todos los recibos de un hermano concreto
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Application.Queries.Recibo.GetRecibosByHermanoIdQuery.HermanoId">
+            <summary>
+            Identificador del hermano
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Application.Queries.Recibo.GetRecibosByHermanoIdQuery.#ctor(System.Int32)">
+            <summary>
+            Constructor de la query
+            </summary>
+            <param name="hermanoId">Identificador del hermano</param>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Application.Queries.Recibo.GetRecibosPagedQuery">
+            <summary>
+            Query para obtener recibos paginados
+            </summary>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Domain.Entities.Hermano">
+            <summary>
+            Entidad que representa a un hermano de la hermandad
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Entities.Hermano.HermanoId">
+            <summary>
+            Identificador único del hermano
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Entities.Hermano.Nombre">
+            <summary>
+            Nombre del hermano
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Entities.Hermano.Apellidos">
+            <summary>
+            Apellidos del hermano
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Entities.Hermano.Direccion">
+            <summary>
+            Dirección del hermano
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Entities.Hermano.IBAN">
+            <summary>
+            IBAN de la cuenta bancaria del hermano
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Entities.Hermano.DNI">
+            <summary>
+            DNI del hermano (opcional)
+            </summary>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Domain.Entities.Recibo">
+            <summary>
+            Entidad que representa un recibo de pago de un hermano
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Entities.Recibo.ReciboId">
+            <summary>
+            Identificador único del recibo
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Entities.Recibo.HermanoId">
+            <summary>
+            Identificador del hermano asociado
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Entities.Recibo.Concepto">
+            <summary>
+            Concepto del recibo
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Entities.Recibo.Importe">
+            <summary>
+            Importe del recibo
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Entities.Recibo.FechaEmision">
+            <summary>
+            Fecha de emisión del recibo
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Entities.Recibo.FechaPago">
+            <summary>
+            Fecha de pago del recibo (null si está pendiente)
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Entities.Recibo.Estado">
+            <summary>
+            Estado del recibo: 0=Pendiente, 1=Pagado, 2=Devuelto
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Entities.Recibo.Hermano">
+            <summary>
+            Navegación al hermano asociado
+            </summary>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Domain.Repositories.IHermanoRepository">
+            <summary>
+            Interfaz del repositorio de hermanos
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Repositories.IHermanoRepository.GetPagedAsync(Hermandad.BackEnd.Core.Domain.Models.PagedQuery)">
+            <summary>
+            Obtiene hermanos paginados con búsqueda opcional
+            </summary>
+            <param name="query">Parámetros de paginación y búsqueda</param>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Repositories.IHermanoRepository.GetByIdAsync(System.Int32)">
+            <summary>
+            Obtiene un hermano por su identificador
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Repositories.IHermanoRepository.CreateAsync(Hermandad.BackEnd.Core.Domain.Entities.Hermano)">
+            <summary>
+            Crea un nuevo hermano
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Repositories.IHermanoRepository.UpdateAsync(Hermandad.BackEnd.Core.Domain.Entities.Hermano)">
+            <summary>
+            Actualiza los datos de un hermano
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Repositories.IHermanoRepository.DeleteAsync(System.Int32)">
+            <summary>
+            Elimina lógicamente un hermano
+            </summary>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Domain.Repositories.IReciboRepository">
+            <summary>
+            Interfaz del repositorio de recibos
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Repositories.IReciboRepository.GetPagedAsync(Hermandad.BackEnd.Core.Domain.Models.PagedQuery)">
+            <summary>
+            Obtiene recibos paginados con búsqueda opcional
+            </summary>
+            <param name="query">Parámetros de paginación y búsqueda</param>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Repositories.IReciboRepository.GetPagedByHermanoIdAsync(System.Int32,Hermandad.BackEnd.Core.Domain.Models.PagedQuery)">
+            <summary>
+            Obtiene recibos paginados de un hermano concreto
+            </summary>
+            <param name="hermanoId">Identificador del hermano</param>
+            <param name="query">Parámetros de paginación y búsqueda</param>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Repositories.IReciboRepository.GetByIdAsync(System.Int32)">
+            <summary>
+            Obtiene un recibo por su identificador
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Repositories.IReciboRepository.GetByHermanoIdAsync(System.Int32)">
+            <summary>
+            Obtiene todos los recibos de un hermano (sin paginar, para validaciones)
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Repositories.IReciboRepository.CreateAsync(Hermandad.BackEnd.Core.Domain.Entities.Recibo)">
+            <summary>
+            Crea un nuevo recibo
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Repositories.IReciboRepository.UpdateAsync(Hermandad.BackEnd.Core.Domain.Entities.Recibo)">
+            <summary>
+            Actualiza un recibo existente
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Repositories.IReciboRepository.DeleteAsync(System.Int32)">
+            <summary>
+            Elimina lógicamente un recibo
+            </summary>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Domain.Services.IHermanoService">
+            <summary>
+            Interfaz del servicio de hermanos
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Services.IHermanoService.GetPagedAsync(Hermandad.BackEnd.Core.Domain.Models.PagedQuery)">
+            <summary>
+            Obtiene hermanos paginados con búsqueda opcional
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Services.IHermanoService.GetByIdAsync(System.Int32)">
+            <summary>
+            Obtiene un hermano por su identificador
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Services.IHermanoService.CreateAsync(Hermandad.BackEnd.Core.Domain.Models.HermanoModel)">
+            <summary>
+            Crea un nuevo hermano
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Services.IHermanoService.UpdateAsync(Hermandad.BackEnd.Core.Domain.Models.HermanoModel)">
+            <summary>
+            Actualiza los datos de un hermano
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Services.IHermanoService.DeleteAsync(System.Int32)">
+            <summary>
+            Elimina lógicamente un hermano
+            </summary>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Domain.Services.IReciboService">
+            <summary>
+            Interfaz del servicio de recibos
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Services.IReciboService.GetPagedAsync(Hermandad.BackEnd.Core.Domain.Models.PagedQuery)">
+            <summary>
+            Obtiene recibos paginados con búsqueda opcional
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Services.IReciboService.GetPagedByHermanoIdAsync(System.Int32,Hermandad.BackEnd.Core.Domain.Models.PagedQuery)">
+            <summary>
+            Obtiene recibos paginados de un hermano concreto
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Services.IReciboService.GetByIdAsync(System.Int32)">
+            <summary>
+            Obtiene un recibo por su identificador
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Services.IReciboService.CreateAsync(Hermandad.BackEnd.Core.Domain.Models.ReciboModel)">
+            <summary>
+            Crea un nuevo recibo
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Services.IReciboService.UpdateAsync(Hermandad.BackEnd.Core.Domain.Models.ReciboModel)">
+            <summary>
+            Actualiza un recibo existente
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Core.Domain.Services.IReciboService.DeleteAsync(System.Int32)">
+            <summary>
+            Elimina lógicamente un recibo
+            </summary>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Domain.Models.HermanoModel">
+            <summary>
+            Modelo de transferencia de datos para Hermano
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Models.HermanoModel.HermanoId">
+            <summary>
+            Identificador único del hermano
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Models.HermanoModel.Nombre">
+            <summary>
+            Nombre del hermano
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Models.HermanoModel.Apellidos">
+            <summary>
+            Apellidos del hermano
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Models.HermanoModel.Direccion">
+            <summary>
+            Dirección del hermano
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Models.HermanoModel.IBAN">
+            <summary>
+            IBAN de la cuenta bancaria del hermano
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Models.HermanoModel.DNI">
+            <summary>
+            DNI del hermano (opcional)
+            </summary>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Domain.Models.PagedResult`1">
+            <summary>
+            Modelo genérico para respuestas paginadas
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Models.PagedResult`1.Data">
+            <summary>
+            Datos de la página actual
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Models.PagedResult`1.Page">
+            <summary>
+            Página actual
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Models.PagedResult`1.PageSize">
+            <summary>
+            Tamaño de página
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Models.PagedResult`1.TotalCount">
+            <summary>
+            Total de registros
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Models.PagedResult`1.TotalPages">
+            <summary>
+            Total de páginas
+            </summary>
+        </member>
+        <member name="T:Hermandad.BackEnd.Core.Domain.Models.ReciboModel">
+            <summary>
+            Modelo de transferencia de datos para Recibo
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Models.ReciboModel.ReciboId">
+            <summary>
+            Identificador único del recibo
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Models.ReciboModel.HermanoId">
+            <summary>
+            Identificador del hermano asociado
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Models.ReciboModel.NombreHermano">
+            <summary>
+            Nombre completo del hermano (para mostrar en listados)
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Models.ReciboModel.Concepto">
+            <summary>
+            Concepto del recibo
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Models.ReciboModel.Importe">
+            <summary>
+            Importe del recibo
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Models.ReciboModel.FechaEmision">
+            <summary>
+            Fecha de emisión del recibo
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Models.ReciboModel.FechaPago">
+            <summary>
+            Fecha de pago del recibo (null si está pendiente)
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Core.Domain.Models.ReciboModel.Estado">
+            <summary>
+            Estado del recibo: 0=Pendiente, 1=Pagado, 2=Devuelto
+            </summary>
+        </member>
+        <member name="T:Hermandad.BackEnd.Infrastructure.Mappers.HermanoMapper">
+            <summary>
+            Mapper de entidad Hermano
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Infrastructure.Mappers.HermanoMapper.#ctor">
+            <summary>
+            Configuración del mapper de Hermano
+            </summary>
+        </member>
+        <member name="T:Hermandad.BackEnd.Infrastructure.Mappers.ReciboMapper">
+            <summary>
+            Mapper de entidad Recibo
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Infrastructure.Mappers.ReciboMapper.#ctor">
+            <summary>
+            Configuración del mapper de Recibo
+            </summary>
+        </member>
+        <member name="T:Hermandad.BackEnd.Infrastructure.Mappers.HermanoProfile">
+            <summary>
+            Profile de mapeo entre HermanoModel y Hermano
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Infrastructure.Mappers.HermanoProfile.#ctor">
+            <summary>
+            Configuración del profile de Hermano
+            </summary>
+        </member>
+        <member name="T:Hermandad.BackEnd.Infrastructure.Mappers.ReciboProfile">
+            <summary>
+            Profile de mapeo entre ReciboModel y Recibo
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Infrastructure.Mappers.ReciboProfile.#ctor">
+            <summary>
+            Configuración del profile de Recibo
+            </summary>
+        </member>
+        <member name="T:Hermandad.BackEnd.Infrastructure.Data.HermandadDbContext">
+            <summary>
+            Contexto de base de datos de la hermandad
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Infrastructure.Data.HermandadDbContext.#ctor(Microsoft.EntityFrameworkCore.DbContextOptions{Hermandad.BackEnd.Infrastructure.Data.HermandadDbContext})">
+            <summary>
+            Constructor del contexto de base de datos
+            </summary>
+            <param name="options">Opciones de configuración del contexto</param>
+        </member>
+        <member name="P:Hermandad.BackEnd.Infrastructure.Data.HermandadDbContext.Hermanos">
+            <summary>
+            Tabla de hermanos
+            </summary>
+        </member>
+        <member name="P:Hermandad.BackEnd.Infrastructure.Data.HermandadDbContext.Recibos">
+            <summary>
+            Tabla de recibos
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Infrastructure.Data.HermandadDbContext.OnModelCreating(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <summary>
+            Configuración del modelo de datos
+            </summary>
+        </member>
+        <member name="T:Hermandad.BackEnd.Infrastructure.Registration.InfrastructureRegistration">
+            <summary>
+            Registro de dependencias de la capa de infraestructura
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Infrastructure.Registration.InfrastructureRegistration.AddInfrastructure(Microsoft.Extensions.DependencyInjection.IServiceCollection)">
+            <summary>
+            Registra los servicios de infraestructura en el contenedor de dependencias
+            </summary>
+            <param name="services">Colección de servicios</param>
+        </member>
+        <member name="T:Hermandad.BackEnd.Business.Registration.BusinessRegistration">
+            <summary>
+            Registro de dependencias de la capa de negocio
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.Business.Registration.BusinessRegistration.AddBusiness(Microsoft.Extensions.DependencyInjection.IServiceCollection)">
+            <summary>
+            Registra los servicios de negocio en el contenedor de dependencias
+            </summary>
+            <param name="services">Colección de servicios</param>
+        </member>
+        <member name="M:Hermandad.BackEnd.API.Controllers.HermanoController.GetPaged(Hermandad.BackEnd.Core.Domain.Models.PagedQuery)">
+            <summary>
+            Obtener hermanos paginados con búsqueda opcional
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.API.Controllers.HermanoController.Get(System.Int32)">
+            <summary>
+            Obtener un hermano por su identificador
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.API.Controllers.HermanoController.Create(Hermandad.BackEnd.Core.Domain.Models.HermanoModel)">
+            <summary>
+            Crear un nuevo hermano
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.API.Controllers.HermanoController.Update(Hermandad.BackEnd.Core.Domain.Models.HermanoModel)">
+            <summary>
+            Modificar los datos de un hermano
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.API.Controllers.HermanoController.Delete(System.Int32)">
+            <summary>
+            Eliminar lógicamente un hermano
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.API.Controllers.ReciboController.GetPaged(Hermandad.BackEnd.Core.Domain.Models.PagedQuery)">
+            <summary>
+            Obtener recibos paginados con búsqueda opcional
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.API.Controllers.ReciboController.GetByHermano(System.Int32,Hermandad.BackEnd.Core.Domain.Models.PagedQuery)">
+            <summary>
+            Obtener recibos paginados de un hermano
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.API.Controllers.ReciboController.Get(System.Int32)">
+            <summary>
+            Obtener un recibo por su identificador
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.API.Controllers.ReciboController.Create(Hermandad.BackEnd.Core.Domain.Models.ReciboModel)">
+            <summary>
+            Crear un nuevo recibo
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.API.Controllers.ReciboController.Update(Hermandad.BackEnd.Core.Domain.Models.ReciboModel)">
+            <summary>
+            Modificar un recibo existente
+            </summary>
+        </member>
+        <member name="M:Hermandad.BackEnd.API.Controllers.ReciboController.Delete(System.Int32)">
+            <summary>
+            Eliminar lógicamente un recibo
+            </summary>
+        </member>
+        <member name="T:BaseEntity">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:BaseEntity.Enabled">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:BaseEntity.IUser">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:BaseEntity.IDate">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:BaseEntity.UUser">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:BaseEntity.UDate">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:BaseEntity.IComments">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:BaseEntity.UComments">
+            <summary>
+            
+            </summary>
+        </member>
+    </members>
+</doc>

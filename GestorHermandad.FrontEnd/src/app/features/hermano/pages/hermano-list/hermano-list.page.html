@@ -1,0 +1,54 @@
+<div class="page-header">
+    <h2>👤 Hermanos</h2>
+    <div class="top-bar">
+        <button (click)="goToNew()">+ Nuevo hermano</button>
+        <button class="btn-filtros" (click)="toggleFilters()">🔍 Filtros</button>
+    </div>
+</div>
+
+<div *ngIf="showFilters" class="filters-panel">
+    <input type="text" placeholder="Buscar por nombre, apellidos o dirección"
+        [(ngModel)]="searchText" (input)="onSearchChange()" />
+</div>
+
+<table class="hermanos-table">
+    <thead>
+        <tr>
+            <th (click)="changeSort('apellidos')" style="cursor: pointer;">
+                Apellidos {{ sortField === 'apellidos' ? (sortDirection === 'asc' ? '↑' : '↓') : '' }}
+            </th>
+            <th (click)="changeSort('nombre')" style="cursor: pointer;">
+                Nombre {{ sortField === 'nombre' ? (sortDirection === 'asc' ? '↑' : '↓') : '' }}
+            </th>
+            <th>DNI</th>
+            <th>Dirección</th>
+            <th>IBAN</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let hermano of hermanos">
+            <td>{{ hermano.apellidos }}</td>
+            <td>{{ hermano.nombre }}</td>
+            <td>{{ hermano.dni || '-' }}</td>
+            <td>{{ hermano.direccion }}</td>
+            <td>{{ hermano.iban }}</td>
+            <td>
+                <button class="btn-edit" (click)="goToEdit(hermano.hermanoId!)">Editar</button>
+                <button class="btn-recibos" (click)="goToRecibos(hermano.hermanoId!)">🧾 Recibos</button>
+                <button class="btn-delete" (click)="delete(hermano.hermanoId!)">Eliminar</button>
+            </td>
+        </tr>
+        <tr *ngIf="hermanos.length === 0">
+            <td colspan="6" style="text-align:center; color: var(--color-text-light); padding: 30px;">
+                No hay hermanos registrados
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="pagination">
+    <button (click)="prevPage()" [disabled]="currentPage === 1">◀ Anterior</button>
+    <span>Página {{ currentPage }} / {{ totalPages }} — {{ totalCount }} hermanos</span>
+    <button (click)="nextPage()" [disabled]="currentPage === totalPages">Siguiente ▶</button>
+</div>

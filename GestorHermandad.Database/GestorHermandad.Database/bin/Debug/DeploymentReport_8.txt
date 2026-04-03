@@ -1,0 +1,19 @@
+﻿** Aspectos destacados
+     Tablas que se volverán a crear con los datos migrados
+       Ninguno
+     Índices clúster que se van a quitar
+       Ninguno
+     Índices clúster que se van a crear
+       Ninguno
+     Posibles incidencias de datos
+       Ninguno
+
+** Acciones del usuario
+     Crear
+       [dbo].[Location] (Tabla)
+       Restricción DEFAULT: restricción sin nombre en [dbo].[Location] (Restricción DEFAULT)
+
+** Acciones de compatibilidad
+
+El nivel de compatibilidad del esquema de destino 170 no se admite, lo cual puede comportar un comportamiento indefinido. Actualice a una versión posterior que admita este nivel de compatibilidad. 
+

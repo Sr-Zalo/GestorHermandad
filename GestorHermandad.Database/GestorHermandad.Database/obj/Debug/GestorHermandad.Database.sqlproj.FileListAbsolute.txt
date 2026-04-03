@@ -1,0 +1,6 @@
+C:\Users\usuario\Desktop\Gestor de Hermandad\GestorHermandad.Database\GestorHermandad.Database\bin\Debug\GestorHermandad.Database.dacpac
+C:\Users\usuario\Desktop\Gestor de Hermandad\GestorHermandad.Database\GestorHermandad.Database\obj\Debug\GestorHermandad.Database.sqlproj.AssemblyReference.cache
+C:\Users\usuario\Desktop\Gestor de Hermandad\GestorHermandad.Database\GestorHermandad.Database\obj\Debug\FP.Dual.Database.dll
+C:\Users\usuario\Desktop\Gestor de Hermandad\GestorHermandad.Database\GestorHermandad.Database\obj\Debug\FP.Dual.Database.pdb
+C:\Users\usuario\Desktop\Gestor de Hermandad\GestorHermandad.Database\GestorHermandad.Database\bin\Debug\FP.Dual.Database.dll
+C:\Users\usuario\Desktop\Gestor de Hermandad\GestorHermandad.Database\GestorHermandad.Database\bin\Debug\FP.Dual.Database.pdb

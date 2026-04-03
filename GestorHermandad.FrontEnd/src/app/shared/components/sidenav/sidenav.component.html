@@ -1,0 +1,17 @@
+<div class="sidenav" [class.collapsed]="isCollapsed">
+    <button class="toggle" (click)="toggle()">☰</button>
+
+    <button (click)="navigate('/hermanos')">
+        <span class="emoji" *ngIf="isCollapsed">👤</span>
+        <span class="label" *ngIf="!isCollapsed">Hermanos</span>
+    </button>
+
+    <button (click)="navigate('/recibos')">
+        <span class="emoji" *ngIf="isCollapsed">🧾</span>
+        <span class="label" *ngIf="!isCollapsed">Recibos</span>
+    </button>
+</div>
+
+<div class="content">
+    <router-outlet></router-outlet>
+</div>

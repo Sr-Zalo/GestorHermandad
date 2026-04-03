@@ -1,0 +1,40 @@
+:root {
+    --color-primary: #6a1b9a;
+    --color-primary-dark: #4a148c;
+    --color-primary-light: #f3e5f5;
+    --color-accent: #f9a825;
+    --color-accent-light: #fff8e1;
+    --color-text: #2c2c2c;
+    --color-text-light: #666;
+    --color-border: #e0e0e0;
+    --color-bg: #f7f5f9;
+    --color-white: #ffffff;
+    --shadow: 0 2px 8px rgba(106, 27, 154, 0.08);
+    --shadow-hover: 0 4px 16px rgba(106, 27, 154, 0.15);
+    --radius: 8px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-bg);
+    margin: 0;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    color: var(--color-text);
+}
+
+h2 {
+    color: var(--color-primary-dark);
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+button {
+    font-family: inherit;
+}
+
+input, select {
+    font-family: inherit;
+}

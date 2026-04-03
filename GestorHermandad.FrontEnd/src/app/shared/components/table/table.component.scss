@@ -1,0 +1,21 @@
+table {
+    width: 100%;
+    border-collapse: collapse;
+
+    th, td {
+        padding: 8px;
+        border-bottom: 1px solid #ddd;
+    }
+
+    th {
+        background: #e0e0e0;
+        text-align: left;
+    }
+
+    button {
+        margin-right: 8px;
+        padding: 5px;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+}

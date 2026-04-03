@@ -1,0 +1,805 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\domain\\models\\recibomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\domain\\models\\recibomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\profiles\\hermanoprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\profiles\\hermanoprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\infrastructure\\repository\\reciborepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\infrastructure\\repository\\reciborepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\infrastructure\\repository\\hermanorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\infrastructure\\repository\\hermanorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\domain\\models\\pagedquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\domain\\models\\pagedquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\presentacion\\webapi\\controllers\\recibocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\presentacion\\webapi\\controllers\\recibocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\presentacion\\webapi\\controllers\\hermanocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\presentacion\\webapi\\controllers\\hermanocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\handlers\\recibo\\getrecibosbyhermanoidpagedhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\handlers\\recibo\\getrecibosbyhermanoidpagedhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\handlers\\recibo\\getrecibospagedhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\handlers\\recibo\\getrecibospagedhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\handlers\\hermano\\gethermanospagedhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\handlers\\hermano\\gethermanospagedhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\queries\\recibo\\getrecibosbyhermanoidpagedquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\queries\\recibo\\getrecibosbyhermanoidpagedquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\queries\\recibo\\getrecibospagedquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\queries\\recibo\\getrecibospagedquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\queries\\hermano\\gethermanospagedquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\queries\\hermano\\gethermanospagedquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\business\\services\\reciboservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\business\\services\\reciboservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\business\\services\\hermanoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\business\\services\\hermanoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\domain\\interfaces\\services\\ireciboservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\domain\\interfaces\\services\\ireciboservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\domain\\interfaces\\services\\ihermanoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\domain\\interfaces\\services\\ihermanoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\domain\\interfaces\\repositories\\ireciborepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\domain\\interfaces\\repositories\\ireciborepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\domain\\interfaces\\repositories\\ihermanorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\domain\\interfaces\\repositories\\ihermanorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\domain\\models\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\domain\\models\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\gestorhermandad.backend.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\gestorhermandad.backend.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\handlers\\recibo\\addrecibohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\handlers\\recibo\\addrecibohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\handlers\\hermano\\addhermanohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\handlers\\hermano\\addhermanohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\handlers\\recibo\\getrecibobyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\handlers\\recibo\\getrecibobyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\handlers\\recibo\\deleterecibohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\handlers\\recibo\\deleterecibohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\handlers\\recibo\\updaterecibohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\handlers\\recibo\\updaterecibohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\handlers\\hermano\\gethermanobyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\handlers\\hermano\\gethermanobyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\handlers\\hermano\\updatehermanohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\handlers\\hermano\\updatehermanohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\handlers\\hermano\\deletehermanohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\handlers\\hermano\\deletehermanohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\queries\\recibo\\getrecibobyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\queries\\recibo\\getrecibobyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\queries\\recibo\\getrecibosbyhermanoidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\queries\\recibo\\getrecibosbyhermanoidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\queries\\hermano\\gethermanobyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\queries\\hermano\\gethermanobyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\commands\\recibo\\deleterecibocommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\commands\\recibo\\deleterecibocommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\commands\\recibo\\updaterecibocommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\commands\\recibo\\updaterecibocommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\commands\\recibo\\addrecibocommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\commands\\recibo\\addrecibocommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\commands\\hermano\\deletehermanocommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\commands\\hermano\\deletehermanocommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\commands\\hermano\\updatehermanocommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\commands\\hermano\\updatehermanocommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\commands\\hermano\\addhermanocommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\commands\\hermano\\addhermanocommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\business\\registration\\businessregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\business\\registration\\businessregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\infrastructure\\registration\\infrastructureregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\infrastructure\\registration\\infrastructureregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\infrastructure\\data\\hermandaddbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\infrastructure\\data\\hermandaddbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\application\\mapper\\hermanomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\application\\mapper\\hermanomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\domain\\models\\hermanomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\domain\\models\\hermanomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\domain\\entities\\hermano.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\domain\\entities\\hermano.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|c:\\users\\usuario\\desktop\\gestor de hermandad\\gestorhemandad.backend\\gestorhermandad.backend\\core\\domain\\entities\\recibo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F08E282-996E-4C21-B2AC-68011AD925FE}|GestorHermandad.BackEnd\\GestorHermandad.BackEnd.csproj|solutionrelative:gestorhermandad.backend\\core\\domain\\entities\\recibo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GetRecibosPagedQuery.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Queries\\Recibo\\GetRecibosPagedQuery.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Queries\\Recibo\\GetRecibosPagedQuery.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Queries\\Recibo\\GetRecibosPagedQuery.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Queries\\Recibo\\GetRecibosPagedQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T11:49:54.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HermanoController.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Presentacion\\WebAPI\\Controllers\\HermanoController.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Presentacion\\WebAPI\\Controllers\\HermanoController.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Presentacion\\WebAPI\\Controllers\\HermanoController.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Presentacion\\WebAPI\\Controllers\\HermanoController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAiwDoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T23:10:38.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReciboController.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Presentacion\\WebAPI\\Controllers\\ReciboController.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Presentacion\\WebAPI\\Controllers\\ReciboController.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Presentacion\\WebAPI\\Controllers\\ReciboController.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Presentacion\\WebAPI\\Controllers\\ReciboController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAiwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T23:10:55.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetRecibosByHermanoIdPagedHandler.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\GetRecibosByHermanoIdPagedHandler.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\GetRecibosByHermanoIdPagedHandler.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\GetRecibosByHermanoIdPagedHandler.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\GetRecibosByHermanoIdPagedHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T11:51:57.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReciboRepository.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Infrastructure\\Repository\\ReciboRepository.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Infrastructure\\Repository\\ReciboRepository.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Infrastructure\\Repository\\ReciboRepository.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Infrastructure\\Repository\\ReciboRepository.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAswIUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T21:50:47.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HermanoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Infrastructure\\Repository\\HermanoRepository.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Infrastructure\\Repository\\HermanoRepository.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Infrastructure\\Repository\\HermanoRepository.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Infrastructure\\Repository\\HermanoRepository.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAADwv1UAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T21:49:32.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PagedQuery.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Domain\\Models\\PagedQuery.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Domain\\Models\\PagedQuery.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Domain\\Models\\PagedQuery.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Domain\\Models\\PagedQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T11:39:37.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReciboModel.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Domain\\Models\\ReciboModel.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Domain\\Models\\ReciboModel.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Domain\\Models\\ReciboModel.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Domain\\Models\\ReciboModel.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAIwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T21:42:31.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HermanoProfile.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Profiles\\HermanoProfile.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Profiles\\HermanoProfile.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Profiles\\HermanoProfile.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Profiles\\HermanoProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T22:47:06.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GetRecibosByHermanoIdPagedQuery.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Queries\\Recibo\\GetRecibosByHermanoIdPagedQuery.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Queries\\Recibo\\GetRecibosByHermanoIdPagedQuery.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Queries\\Recibo\\GetRecibosByHermanoIdPagedQuery.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Queries\\Recibo\\GetRecibosByHermanoIdPagedQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T11:50:22.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetHermanosPagedHandler.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Hermano\\GetHermanosPagedHandler.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Hermano\\GetHermanosPagedHandler.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Hermano\\GetHermanosPagedHandler.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Hermano\\GetHermanosPagedHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T11:50:46.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetRecibosPagedHandler.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\GetRecibosPagedHandler.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\GetRecibosPagedHandler.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\GetRecibosPagedHandler.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\GetRecibosPagedHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T11:51:05.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GetHermanosPagedQuery.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Queries\\Hermano\\GetHermanosPagedQuery.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Queries\\Hermano\\GetHermanosPagedQuery.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Queries\\Hermano\\GetHermanosPagedQuery.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Queries\\Hermano\\GetHermanosPagedQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T11:49:27.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IReciboRepository.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Domain\\Interfaces\\Repositories\\IReciboRepository.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Domain\\Interfaces\\Repositories\\IReciboRepository.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Domain\\Interfaces\\Repositories\\IReciboRepository.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Domain\\Interfaces\\Repositories\\IReciboRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T21:44:00.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IHermanoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Domain\\Interfaces\\Repositories\\IHermanoRepository.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Domain\\Interfaces\\Repositories\\IHermanoRepository.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Domain\\Interfaces\\Repositories\\IHermanoRepository.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Domain\\Interfaces\\Repositories\\IHermanoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T21:43:43.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IHermanoService.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Domain\\Interfaces\\Services\\IHermanoService.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Domain\\Interfaces\\Services\\IHermanoService.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Domain\\Interfaces\\Services\\IHermanoService.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Domain\\Interfaces\\Services\\IHermanoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T21:44:50.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IReciboService.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Domain\\Interfaces\\Services\\IReciboService.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Domain\\Interfaces\\Services\\IReciboService.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Domain\\Interfaces\\Services\\IReciboService.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Domain\\Interfaces\\Services\\IReciboService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T21:45:40.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HermanoService.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Business\\Services\\HermanoService.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Business\\Services\\HermanoService.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Business\\Services\\HermanoService.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Business\\Services\\HermanoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T21:48:18.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ReciboService.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Business\\Services\\ReciboService.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Business\\Services\\ReciboService.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Business\\Services\\ReciboService.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Business\\Services\\ReciboService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T21:48:39.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GestorHermandad.BackEnd.http",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\GestorHermandad.BackEnd.http",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\GestorHermandad.BackEnd.http",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\GestorHermandad.BackEnd.http",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\GestorHermandad.BackEnd.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-03-05T21:35:11.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DeleteReciboHandler.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\DeleteReciboHandler.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\DeleteReciboHandler.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\DeleteReciboHandler.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\DeleteReciboHandler.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T23:03:50.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GetReciboByIdHandler.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\GetReciboByIdHandler.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\GetReciboByIdHandler.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\GetReciboByIdHandler.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\GetReciboByIdHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T23:04:35.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\appsettings.json",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\appsettings.json",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\appsettings.json",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-05T23:11:20.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PagedResult.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Domain\\Models\\PagedResult.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Domain\\Models\\PagedResult.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Domain\\Models\\PagedResult.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Domain\\Models\\PagedResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T11:39:02.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\appsettings.Development.json",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAACBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-05T23:12:19.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Program.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Program.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Program.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T23:12:50.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AddHermanoHandler.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Hermano\\AddHermanoHandler.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Hermano\\AddHermanoHandler.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Hermano\\AddHermanoHandler.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Hermano\\AddHermanoHandler.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwC4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T22:59:52.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AddReciboHandler.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\AddReciboHandler.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\AddReciboHandler.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\AddReciboHandler.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\AddReciboHandler.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwDAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T23:03:08.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UpdateReciboHandler.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\UpdateReciboHandler.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\UpdateReciboHandler.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\UpdateReciboHandler.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Recibo\\UpdateReciboHandler.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAiwDgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T23:03:31.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "GetHermanoByIdHandler.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Hermano\\GetHermanoByIdHandler.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Hermano\\GetHermanoByIdHandler.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Hermano\\GetHermanoByIdHandler.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Hermano\\GetHermanoByIdHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T23:02:09.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UpdateHermanoHandler.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Hermano\\UpdateHermanoHandler.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Hermano\\UpdateHermanoHandler.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Hermano\\UpdateHermanoHandler.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Hermano\\UpdateHermanoHandler.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAiwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T23:01:16.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DeleteHermanoHandler.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Hermano\\DeleteHermanoHandler.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Hermano\\DeleteHermanoHandler.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Hermano\\DeleteHermanoHandler.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Handlers\\Hermano\\DeleteHermanoHandler.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA2wDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T23:00:26.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "GetRecibosByHermanoIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Queries\\Recibo\\GetRecibosByHermanoIdQuery.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Queries\\Recibo\\GetRecibosByHermanoIdQuery.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Queries\\Recibo\\GetRecibosByHermanoIdQuery.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Queries\\Recibo\\GetRecibosByHermanoIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T22:57:06.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "GetReciboByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Queries\\Recibo\\GetReciboByIdQuery.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Queries\\Recibo\\GetReciboByIdQuery.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Queries\\Recibo\\GetReciboByIdQuery.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Queries\\Recibo\\GetReciboByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T22:56:22.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GetHermanoByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Queries\\Hermano\\GetHermanoByIdQuery.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Queries\\Hermano\\GetHermanoByIdQuery.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Queries\\Hermano\\GetHermanoByIdQuery.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Queries\\Hermano\\GetHermanoByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T22:55:29.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UpdateReciboCommand.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Commands\\Recibo\\UpdateReciboCommand.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Commands\\Recibo\\UpdateReciboCommand.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Commands\\Recibo\\UpdateReciboCommand.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Commands\\Recibo\\UpdateReciboCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T22:53:07.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DeleteReciboCommand.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Commands\\Recibo\\DeleteReciboCommand.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Commands\\Recibo\\DeleteReciboCommand.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Commands\\Recibo\\DeleteReciboCommand.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Commands\\Recibo\\DeleteReciboCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T22:52:50.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AddReciboCommand.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Commands\\Recibo\\AddReciboCommand.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Commands\\Recibo\\AddReciboCommand.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Commands\\Recibo\\AddReciboCommand.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Commands\\Recibo\\AddReciboCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T22:52:29.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "DeleteHermanoCommand.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Commands\\Hermano\\DeleteHermanoCommand.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Commands\\Hermano\\DeleteHermanoCommand.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Commands\\Hermano\\DeleteHermanoCommand.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Commands\\Hermano\\DeleteHermanoCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T22:51:35.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UpdateHermanoCommand.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Commands\\Hermano\\UpdateHermanoCommand.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Commands\\Hermano\\UpdateHermanoCommand.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Commands\\Hermano\\UpdateHermanoCommand.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Commands\\Hermano\\UpdateHermanoCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T22:51:17.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AddHermanoCommand.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Commands\\Hermano\\AddHermanoCommand.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Commands\\Hermano\\AddHermanoCommand.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Commands\\Hermano\\AddHermanoCommand.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Commands\\Hermano\\AddHermanoCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T22:50:51.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "InfrastructureRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Infrastructure\\Registration\\InfrastructureRegistration.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Infrastructure\\Registration\\InfrastructureRegistration.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Infrastructure\\Registration\\InfrastructureRegistration.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Infrastructure\\Registration\\InfrastructureRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T22:48:27.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "HermandadDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Infrastructure\\Data\\HermandadDbContext.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Infrastructure\\Data\\HermandadDbContext.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Infrastructure\\Data\\HermandadDbContext.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Infrastructure\\Data\\HermandadDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T22:48:05.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "HermanoMapper.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Mapper\\HermanoMapper.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Application\\Mapper\\HermanoMapper.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Application\\Mapper\\HermanoMapper.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Application\\Mapper\\HermanoMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T22:46:00.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "BusinessRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Business\\Registration\\BusinessRegistration.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Business\\Registration\\BusinessRegistration.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Business\\Registration\\BusinessRegistration.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Business\\Registration\\BusinessRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T22:44:39.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "HermanoModel.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Domain\\Models\\HermanoModel.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Domain\\Models\\HermanoModel.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Domain\\Models\\HermanoModel.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Domain\\Models\\HermanoModel.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T21:42:15.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Recibo.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Domain\\Entities\\Recibo.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Domain\\Entities\\Recibo.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Domain\\Entities\\Recibo.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Domain\\Entities\\Recibo.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T21:41:49.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Hermano.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Domain\\Entities\\Hermano.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Domain\\Entities\\Hermano.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Domain\\Entities\\Hermano.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Domain\\Entities\\Hermano.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T21:41:28.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Domain\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "GestorHermandad.BackEnd\\Core\\Domain\\Entities\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Gestor de Hermandad\\GestorHemandad.BackEnd\\GestorHermandad.BackEnd\\Core\\Domain\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "GestorHermandad.BackEnd\\Core\\Domain\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwBkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T21:37:54.998Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

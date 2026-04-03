@@ -1,0 +1,21 @@
+﻿** Aspectos destacados
+     Tablas que se volverán a crear con los datos migrados
+       Ninguno
+     Índices clúster que se van a quitar
+       Ninguno
+     Índices clúster que se van a crear
+       Ninguno
+     Posibles incidencias de datos
+       Ninguno
+
+** Acciones del usuario
+     Crear
+       [dbo].[Hermano] (Tabla)
+       [dbo].[Recibo] (Tabla)
+       Restricción DEFAULT: restricción sin nombre en [dbo].[Hermano] (Restricción DEFAULT)
+       Restricción DEFAULT: restricción sin nombre en [dbo].[Recibo] (Restricción DEFAULT)
+       Restricción DEFAULT: restricción sin nombre en [dbo].[Recibo] (Restricción DEFAULT)
+       Restricción DEFAULT: restricción sin nombre en [dbo].[Recibo] (Restricción DEFAULT)
+       [dbo].[FK_Recibo_Hermano] (Clave externa)
+
+** Acciones de compatibilidad

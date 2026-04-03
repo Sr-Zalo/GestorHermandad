@@ -1,0 +1,63 @@
+<div class="page-header">
+    <h2>🧾 Recibos {{ hermanoId ? '(Hermano #' + hermanoId + ')' : '' }}</h2>
+    <div class="top-bar">
+        <button (click)="goToNew()">+ Nuevo recibo</button>
+        <button class="btn-filtros" (click)="toggleFilters()">🔍 Filtros</button>
+    </div>
+</div>
+
+<div *ngIf="showFilters" class="filters-panel">
+    <input type="text" placeholder="Buscar por concepto o hermano"
+        [(ngModel)]="searchText" (input)="onSearchChange()" />
+    <select [(ngModel)]="filterEstado" (change)="onEstadoChange()">
+        <option value="ALL">Todos los estados</option>
+        <option value="0">🕐 Pendiente</option>
+        <option value="1">✅ Pagado</option>
+        <option value="2">↩️ Devuelto</option>
+    </select>
+</div>
+
+<table class="recibos-table">
+    <thead>
+        <tr>
+            <th (click)="changeSort('nombrehermano')" style="cursor: pointer;">
+                Hermano {{ sortField === 'nombrehermano' ? (sortDirection === 'asc' ? '↑' : '↓') : '' }}
+            </th>
+            <th>Dirección</th>
+            <th>Concepto</th>
+            <th>Importe</th>
+            <th (click)="changeSort('fechaEmision')" style="cursor: pointer;">
+                Fecha Emisión {{ sortField === 'fechaEmision' ? (sortDirection === 'asc' ? '↑' : '↓') : '' }}
+            </th>
+            <th>Fecha Pago</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let recibo of recibos">
+            <td>{{ recibo.nombreHermano }}</td>
+            <td>{{ getDireccion(recibo.hermanoId) }}</td>
+            <td>{{ recibo.concepto || '-' }}</td>
+            <td>{{ recibo.importe | currency:'EUR' }}</td>
+            <td>{{ recibo.fechaEmision | date:'dd/MM/yyyy' }}</td>
+            <td>{{ recibo.fechaPago ? (recibo.fechaPago | date:'dd/MM/yyyy') : '-' }}</td>
+            <td>{{ getEstadoLabel(recibo.estado) }}</td>
+            <td>
+                <button class="btn-edit" (click)="goToEdit(recibo.reciboId!)">Editar</button>
+                <button class="btn-delete" (click)="delete(recibo.reciboId!)">Eliminar</button>
+            </td>
+        </tr>
+        <tr *ngIf="recibos.length === 0">
+            <td colspan="8" style="text-align:center; color: var(--color-text-light); padding: 30px;">
+                No hay recibos
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="pagination">
+    <button (click)="prevPage()" [disabled]="currentPage === 1">◀ Anterior</button>
+    <span>Página {{ currentPage }} / {{ totalPages }} — {{ totalCount }} recibos</span>
+    <button (click)="nextPage()" [disabled]="currentPage === totalPages">Siguiente ▶</button>
+</div>
